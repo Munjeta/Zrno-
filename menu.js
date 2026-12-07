@@ -32,7 +32,7 @@ const MENU = [
     groups: [
       { title: "Specijaliteti od kafe", items: [
         { n: "Irish coffee", p: "290", d: "žuti šećer, Jameson, espresso, slatka pavlaka, muskatni orah" },
-        { n: "Mocha", p: "15", d: "espresso, topla čokolada, mleko, šlag" },
+        { n: "Mocha", p: "350", d: "espresso, topla čokolada, mleko, šlag" },
         { n: "Ice coffee", p: "275", d: "espresso, led, mleko, sladoled od vanile, šlag" },
         { n: "Nutella coffee", p: "295", d: "espresso, nutela, mleko, nesquick" },
         { n: "Caramel ice", p: "255", d: "karamela, espresso, mleko" },
