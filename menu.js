@@ -2,12 +2,14 @@
    CENOVNIK
    Ovde se menjaju cene i stavke menija. Svaka stavka:
      n: naziv,  p: cena u dinarima,  v: količina (nije obavezno),
-     d: opis u zagradi (nije obavezno)
+     d: opis (nije obavezno),
+     img: fotografija, npr. "img/meni/espresso.webp" (nije obavezno)
+   Kategorija sa photos: false prikazuje kartice bez fotografija.
    Posle izmene sačuvaj fajl; sajt sam napravi kartice.
    ===================================================================== */
 const MENU = [
   {
-    id: "kafa", label: "Kafa",
+    id: "kafa", label: "Kafa", icon: "kafa",
     groups: [
       { title: "Kafa", items: [
         { n: "Domaća kafa", p: "110" },
@@ -15,20 +17,20 @@ const MENU = [
         { n: "Dupli espresso", p: "200 / 240" },
         { n: "Macchiato", p: "135" },
         { n: "Espresso sa mlekom", p: "140" },
-        { n: "Cappuccino", p: "155" },
-        { n: "Coffee latte", p: "170" },
+        { n: "Cappuccino", p: "155", img: "img/kapucino-kasika.webp", pos: "50% 72%" },
+        { n: "Coffee latte", p: "170", img: "img/latte-art.webp", pos: "50% 58%" },
         { n: "Nescafe", p: "170" },
         { n: "Molinari decafe", p: "155" },
       ] },
-      { title: "Dodaci", items: [
-        { n: "Mleko", p: "20" },
-        { n: "Sojino mleko", p: "25" },
-        { n: "Šlag", p: "35" },
+      { title: "Dodaci uz kafu", kind: "addons", items: [
+        { n: "Mleko", p: "20", icon: "mleko" },
+        { n: "Sojino mleko", p: "25", icon: "soja" },
+        { n: "Šlag", p: "35", icon: "slag" },
       ] },
     ],
   },
   {
-    id: "specijaliteti", label: "Specijaliteti od kafe",
+    id: "specijaliteti", label: "Specijaliteti od kafe", icon: "specijaliteti",
     groups: [
       { title: "Specijaliteti od kafe", items: [
         { n: "Irish coffee", p: "290", d: "žuti šećer, Jameson, espresso, slatka pavlaka, muskatni orah" },
@@ -40,7 +42,7 @@ const MENU = [
     ],
   },
   {
-    id: "topli", label: "Topli napici",
+    id: "topli", label: "Topli napici", icon: "topli",
     groups: [
       { title: "Topli napici", items: [
         { n: "Čajevi", p: "165", d: "selekcija čajeva" },
@@ -50,7 +52,7 @@ const MENU = [
     ],
   },
   {
-    id: "hladni", label: "Hladni napici",
+    id: "hladni", label: "Hladni napici", icon: "hladni",
     groups: [
       { title: "Sveže ceđeni sokovi", items: [
         { n: "Pomorandža", v: "0,3", p: "230" },
@@ -77,7 +79,7 @@ const MENU = [
     ],
   },
   {
-    id: "sokovi", label: "Sokovi i voda",
+    id: "sokovi", label: "Sokovi i voda", icon: "sokovi",
     groups: [
       { title: "Bezalkoholna pića", items: [
         { n: "Cockta", v: "0,25", p: "175" },
@@ -99,7 +101,7 @@ const MENU = [
     ],
   },
   {
-    id: "pivo-vino", label: "Pivo, vino i cider",
+    id: "pivo-vino", label: "Pivo, vino i cider", icon: "pivo", photos: false,
     groups: [
       { title: "Piva", items: [
         { n: "Točeno Bavaria", v: "0,25", p: "150" },
@@ -120,7 +122,7 @@ const MENU = [
     ],
   },
   {
-    id: "zestoka", label: "Žestoka pića",
+    id: "zestoka", label: "Žestoka pića", icon: "zestoka", photos: false,
     groups: [
       { title: "Viski", items: [
         { n: "Jack Daniel's", v: "0,03", p: "305" },
@@ -155,7 +157,7 @@ const MENU = [
     ],
   },
   {
-    id: "kokteli", label: "Kokteli",
+    id: "kokteli", label: "Kokteli", icon: "kokteli", photos: false,
     groups: [
       { title: "Kokteli", items: [
         { n: "Hugo spritz", p: "405" },
@@ -168,36 +170,89 @@ const MENU = [
   },
 ];
 
-/* ---------- builds the tabs and price cards (no need to edit below) ---------- */
+/* ---------- line icons (24×24, drawn with the text colour) ---------- */
+const MENU_ICONS = {
+  kafa: '<path d="M4 10h12v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H15.4"/><path d="M3 21h16"/><path d="M8 3c-.8 1 .8 2 0 3M11.5 3c-.8 1 .8 2 0 3"/>',
+  specijaliteti: '<path d="M5 12h11v2a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 13h1.3a2.2 2.2 0 0 1 0 4.4H15"/><path d="M5.6 12a3 3 0 0 1 2.1-3.6 3 3 0 0 1 5.3-.9 3 3 0 0 1 2.6 4.5"/><path d="M4 21.5h14"/>',
+  topli: '<path d="M5 8h11v8a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M10 3.5v7.5"/><rect x="8.5" y="11" width="3" height="3.4" rx=".5"/>',
+  hladni: '<path d="M6 7h12l-1.5 13.1a1 1 0 0 1-1 .9h-7a1 1 0 0 1-1-.9z"/><path d="M13 7l2-4h3"/><path d="M6.6 12h10.8"/>',
+  sokovi: '<path d="M12 3.5c3 3.8 6 7.2 6 10.5a6 6 0 0 1-12 0c0-3.3 3-6.7 6-10.5z"/><path d="M9 14.5a3 3 0 0 0 2.5 2.8"/>',
+  pivo: '<path d="M5 8h10v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/><path d="M15 10h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-2"/><path d="M4.6 8.2A2.5 2.5 0 0 1 7.5 5a2.7 2.7 0 0 1 4.6.3A2.4 2.4 0 0 1 15.4 8"/><path d="M8.5 12v5.5M11.5 12v5.5"/>',
+  zestoka: '<path d="M5 6h14l-1.6 13.2a2 2 0 0 1-2 1.8H8.6a2 2 0 0 1-2-1.8z"/><path d="M6.1 11h11.8"/>',
+  kokteli: '<path d="M4 4h16l-8 8.5z"/><path d="M12 12.5V20M8 20.5h8"/><path d="M15.5 4l3-2.5"/>',
+  zrna: '<ellipse cx="9" cy="14" rx="3.6" ry="5" transform="rotate(-35 9 14)"/><path d="M6.6 10.6c2 1.8.7 4.8 4.4 6.6"/><ellipse cx="17" cy="11" rx="3" ry="4.2" transform="rotate(25 17 11)"/><path d="M15.6 7.5c1.6 1.5.2 4 2.6 6.8"/><path d="M13 2.5c-.8 1 .8 2 0 3"/>',
+  dodatak: '<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',
+  mleko: '<path d="M8 3.5h7l-1 3 2.5 3.2V19a2 2 0 0 1-2 2H8.5a2 2 0 0 1-2-2V9.7L9 6.5z"/><path d="M6.6 11h9.9"/>',
+  soja: '<path d="M5 19.5C5 11 10 6 19 4.5 18 13.5 13 19 5 19.5z"/><path d="M5 19.5c3-4.2 6-7.2 9.5-9.5"/>',
+  slag: '<path d="M4.5 19.5h15"/><path d="M6 19.5c-1.3-2.6.4-5 3.2-5-1.2-2.2.6-4.6 2.6-4.4-.3-1.9.5-3.4 2-4.6.9 1.6 1.4 3.2.6 4.7 2 .3 3 2.4 1.6 4.3 2.4.2 3.3 2.8 2 5"/>',
+};
+
+/* ---------- builds the tabs and cards (no need to edit below) ---------- */
 (() => {
   const tabsEl = document.getElementById("menuTabs");
   const panelsEl = document.getElementById("menuPanels");
+  const barEl = document.getElementById("menuBar");
   if (!tabsEl || !panelsEl) return;
-  const COLORS = ["#ff6a2b", "#ffb627", "#e8445a", "#7bc47f", "#c77dff", "#4cc9f0"];
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const icon = (id, cls = "") => `<svg class="micon ${cls}" viewBox="0 0 24 24" aria-hidden="true">${MENU_ICONS[id] || ""}</svg>`;
+  const price = (p) => `<span class="mcard__price">${esc(p)} <small>din</small></span>`;
 
-  let k = 0;
-  const card = (it) => `<article class="item" style="--c:${COLORS[k++ % COLORS.length]}">
-      <div class="item__top"><h4 class="item__name">${esc(it.n)}</h4><span class="price">${esc(it.p)}</span></div>
-      ${it.v ? `<span class="item__size">${esc(it.v)} l</span>` : ""}
-      ${it.d ? `<p>${esc(it.d)}</p>` : ""}
+  const card = (it, cat) => {
+    const media = cat.photos === false ? "" : `<div class="mcard__media${it.img ? "" : " mcard__media--empty"}">${
+      it.img
+        ? `<img src="${esc(it.img)}" alt="${esc(it.n)}" loading="lazy" decoding="async"${it.pos ? ` style="object-position:${esc(it.pos)}"` : ""}>`
+        : icon(cat.icon, "mcard__placeholder")
+    }</div>`;
+    return `<article class="mcard${media ? "" : " mcard--text"}">
+      ${media}
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">${esc(it.n)}</h4>${price(it.p)}</div>
+        ${it.v ? `<p class="mcard__size">${esc(it.v)} l</p>` : ""}
+        ${it.d ? `<p class="mcard__desc">${esc(it.d)}</p>` : ""}
+      </div>
     </article>`;
+  };
+
+  const addons = (g) => `<div class="maddons">
+      <p class="maddons__title">${icon("dodatak")}${esc(g.title)}</p>
+      <ul class="maddons__list">${g.items.map((it) => `<li>${icon(it.icon)}<span><b>${esc(it.n)}</b>${esc(it.p)} din</span></li>`).join("")}</ul>
+    </div>`;
 
   tabsEl.innerHTML = MENU.map((c, i) =>
-    `<button class="tab${i ? "" : " is-active"}" type="button" role="tab" id="tab-${c.id}" aria-controls="panel-${c.id}" aria-selected="${!i}" tabindex="${i ? -1 : 0}">${esc(c.label)}</button>`
+    `<button class="mtab${i ? "" : " is-active"}" type="button" role="tab" id="tab-${c.id}" aria-controls="panel-${c.id}" aria-selected="${!i}" tabindex="${i ? -1 : 0}">${icon(c.icon)}<span>${esc(c.label)}</span></button>`
   ).join("");
 
   panelsEl.innerHTML = MENU.map((c, i) => {
-    k = 0;
-    const solo = c.groups.length === 1;
-    return `<div class="menu__panel" role="tabpanel" id="panel-${c.id}" aria-labelledby="tab-${c.id}"${i ? " hidden" : ""}>
-      ${c.groups.map((g) => `${solo ? "" : `<h3 class="menu__group">${esc(g.title)}</h3>`}
-      <div class="menu__grid">${g.items.map(card).join("")}</div>`).join("")}
-    </div>`;
+    const body = c.groups.map((g) => {
+      if (g.kind === "addons") return addons(g);
+      const sub = g.title !== c.label ? `<h4 class="mgroup">${esc(g.title)}</h4>` : "";
+      return `${sub}<div class="mgrid${c.photos === false ? " mgrid--text" : ""}">${g.items.map((it) => card(it, c)).join("")}</div>`;
+    }).join("");
+    return `<section class="mpanel" role="tabpanel" id="panel-${c.id}" aria-labelledby="tab-${c.id}" tabindex="-1"${i ? " hidden" : ""}>
+      <div class="mpanel__head"><h3 class="mpanel__title">${esc(c.label)}</h3><span class="mpanel__line"></span>${icon("zrna", "mpanel__deco")}</div>
+      ${body}
+    </section>`;
   }).join("");
 
-  const tabs = [...tabsEl.querySelectorAll(".tab")];
-  const select = (tab, focus) => {
+  const tabs = [...tabsEl.querySelectorAll(".mtab")];
+  const reduce = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Keep the chosen tab visible in the sideways-scrolling row (phones).
+  const centerTab = (tab) => {
+    if (tabsEl.scrollWidth <= tabsEl.clientWidth) return;
+    const off = tab.getBoundingClientRect().left - tabsEl.getBoundingClientRect().left;
+    tabsEl.scrollTo({ left: tabsEl.scrollLeft + off - (tabsEl.clientWidth - tab.offsetWidth) / 2, behavior: reduce() ? "auto" : "smooth" });
+  };
+
+  // Bring the start of the chosen category up under the sticky category bar.
+  const scrollToPanel = (panel) => {
+    const barBottom = barEl ? barEl.getBoundingClientRect().height + parseFloat(getComputedStyle(barEl).top || 0) : 0;
+    const target = panel.getBoundingClientRect().top + window.scrollY - barBottom - 12;
+    if (Math.abs(target - window.scrollY) < 8) return;
+    window.scrollTo({ top: target, behavior: reduce() ? "auto" : "smooth" });
+  };
+
+  const select = (tab, { focus = false, scroll = true } = {}) => {
     tabs.forEach((t) => {
       const on = t === tab;
       t.classList.toggle("is-active", on);
@@ -208,20 +263,27 @@ const MENU = [
       p.classList.remove("is-entering");
       if (on) { void p.offsetWidth; p.classList.add("is-entering"); }
     });
-    if (focus) tab.focus();
-    // On phones the tab row scrolls sideways: keep the chosen tab in view.
-    if (tabsEl.scrollWidth > tabsEl.clientWidth) {
-      const off = tab.getBoundingClientRect().left - tabsEl.getBoundingClientRect().left;
-      tabsEl.scrollTo({ left: tabsEl.scrollLeft + off - (tabsEl.clientWidth - tab.offsetWidth) / 2, behavior: "smooth" });
-    }
+    if (focus) tab.focus({ preventScroll: true });
+    centerTab(tab);
+    if (scroll) scrollToPanel(document.getElementById(tab.getAttribute("aria-controls")));
   };
+
   tabs.forEach((t, i) => {
     t.addEventListener("click", () => select(t));
     t.addEventListener("keydown", (e) => {
       const n = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
       if (n === undefined) return;
       e.preventDefault();
-      select(tabs[(n + tabs.length) % tabs.length], true);
+      select(tabs[(n + tabs.length) % tabs.length], { focus: true, scroll: false });
     });
   });
+
+  // Mark the bar once it sticks, for its shadow.
+  if (barEl && "IntersectionObserver" in window) {
+    const sentinel = document.createElement("div");
+    sentinel.className = "menu__sentinel";
+    barEl.before(sentinel);
+    new IntersectionObserver(([en]) => barEl.classList.toggle("is-stuck", !en.isIntersecting && en.boundingClientRect.top < 0))
+      .observe(sentinel);
+  }
 })();

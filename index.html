@@ -104,17 +104,20 @@
 
   <!-- ===== MENU ===== -->
   <section class="menu" id="meni">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow eyebrow--dark">Meni</p>
-        <h2 class="section-title">Šta ćeš <em>danas?</em></h2>
-      </div>
+    <div class="wrap menu__wrap">
+      <header class="menu__head reveal">
+        <p class="menu__eyebrow">Meni</p>
+        <h2 class="menu__title">Šta ćeš <em>danas?</em></h2>
+        <svg class="menu__swoosh" viewBox="0 0 300 20" aria-hidden="true"><path d="M5 15C80 2 220 2 295 15"/></svg>
+      </header>
 
-      <!-- Tabs and price cards are built by menu.js from the price list in that file. -->
-      <div class="tabs reveal" id="menuTabs" role="tablist" aria-label="Kategorije menija"></div>
+      <!-- Tabs and cards are built by menu.js from the price list in that file. -->
+      <div class="menu__bar" id="menuBar">
+        <div class="menu__tabs" id="menuTabs" role="tablist" aria-label="Kategorije menija"></div>
+      </div>
       <div id="menuPanels"></div>
       <noscript><p class="menu__note">Za prikaz cenovnika uključi JavaScript.</p></noscript>
-      <p class="menu__note reveal">Sve cene su u dinarima. Količine su u litrima.</p>
+      <p class="menu__note">Sve cene su u dinarima. Količine su u litrima.</p>
     </div>
   </section>
 
