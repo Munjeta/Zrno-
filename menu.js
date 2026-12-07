@@ -246,8 +246,13 @@ const MENU_ICONS = {
 
   // Bring the start of the chosen category up under the sticky category bar.
   const scrollToPanel = (panel) => {
-    const barBottom = barEl ? barEl.getBoundingClientRect().height + parseFloat(getComputedStyle(barEl).top || 0) : 0;
-    const target = panel.getBoundingClientRect().top + window.scrollY - barBottom - 12;
+    const panelY = panel.getBoundingClientRect().top + window.scrollY;
+    let barTop = barEl ? parseFloat(getComputedStyle(barEl).top || 0) : 0;
+    // Scrolling up brings the site header back, which pushes the sticky bar down.
+    const nav = document.getElementById("nav");
+    if (barEl && nav && panelY < window.scrollY) barTop = Math.max(barTop, nav.offsetTop + nav.offsetHeight + 10);
+    const barBottom = barEl ? barEl.getBoundingClientRect().height + barTop : 0;
+    const target = panelY - barBottom - 12;
     if (Math.abs(target - window.scrollY) < 8) return;
     window.scrollTo({ top: target, behavior: reduce() ? "auto" : "smooth" });
   };
@@ -275,6 +280,16 @@ const MENU_ICONS = {
       if (n === undefined) return;
       e.preventDefault();
       select(tabs[(n + tabs.length) % tabs.length], { focus: true, scroll: false });
+    });
+  });
+
+  // Links elsewhere on the page (footer) that open a category: <a href="#meni" data-menu-cat="kafa">
+  document.querySelectorAll("[data-menu-cat]").forEach((a) => {
+    a.addEventListener("click", (e) => {
+      const tab = document.getElementById(`tab-${a.dataset.menuCat}`);
+      if (!tab) return;
+      e.preventDefault();
+      select(tab);
     });
   });
 
