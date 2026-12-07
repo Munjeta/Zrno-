@@ -12,20 +12,20 @@ const MENU = [
     id: "kafa", label: "Kafa", icon: "kafa",
     groups: [
       { title: "Kafa", items: [
-        { n: "Domaća kafa", p: "110", img: "img/meni/domaca-kafa.svg" },
-        { n: "Espresso / special", p: "125 / 155", img: "img/meni/espresso-special.svg" },
-        { n: "Dupli espresso", p: "200 / 240", img: "img/meni/dupli-espresso.svg" },
-        { n: "Macchiato", p: "135", img: "img/meni/macchiato.svg" },
-        { n: "Espresso sa mlekom", p: "140", img: "img/meni/espresso-sa-mlekom.svg" },
-        { n: "Cappuccino", p: "155", img: "img/kapucino-kasika.webp", pos: "50% 72%" },
-        { n: "Coffee latte", p: "170", img: "img/latte-art.webp", pos: "50% 58%" },
-        { n: "Nescafe", p: "170", img: "img/meni/nescafe.svg" },
-        { n: "Molinari decafe", p: "155", img: "img/meni/molinari-decafe.svg" },
+        { n: "Domaća kafa", p: "110", img: "img/meni/domaca-kafa.webp" },
+        { n: "Espresso / special", p: "125 / 155", img: "img/meni/espresso-special.webp" },
+        { n: "Dupli espresso", p: "200 / 240", img: "img/meni/dupli-espresso.webp" },
+        { n: "Macchiato", p: "135", img: "img/meni/macchiato.webp" },
+        { n: "Espresso sa mlekom", p: "140", img: "img/meni/espresso-sa-mlekom.webp" },
+        { n: "Cappuccino", p: "155", img: "img/meni/cappuccino.webp" },
+        { n: "Coffee latte", p: "170", img: "img/meni/coffee-latte.webp" },
+        { n: "Nescafe", p: "170", img: "img/meni/nescafe.webp" },
+        { n: "Molinari decafe", p: "155", img: "img/meni/molinari-decafe.webp" },
       ] },
       { title: "Dodaci uz kafu", kind: "addons", items: [
-        { n: "Mleko", p: "20", icon: "mleko" },
-        { n: "Sojino mleko", p: "25", icon: "soja" },
-        { n: "Šlag", p: "35", icon: "slag" },
+        { n: "Mleko", p: "20", icon: "mleko", img: "img/meni/mleko.webp" },
+        { n: "Sojino mleko", p: "25", icon: "soja", img: "img/meni/sojino-mleko.webp" },
+        { n: "Šlag", p: "35", icon: "slag", img: "img/meni/slag.webp" },
       ] },
     ],
   },
@@ -33,11 +33,11 @@ const MENU = [
     id: "specijaliteti", label: "Specijaliteti od kafe", icon: "specijaliteti",
     groups: [
       { title: "Specijaliteti od kafe", items: [
-        { n: "Irish coffee", p: "290", d: "žuti šećer, Jameson, espresso, slatka pavlaka, muskatni orah", img: "img/meni/irish-coffee.svg" },
-        { n: "Mocha", p: "350", d: "espresso, topla čokolada, mleko, šlag", img: "img/meni/mocha.svg" },
-        { n: "Ice coffee", p: "275", d: "espresso, led, mleko, sladoled od vanile, šlag", img: "img/meni/ice-coffee.svg" },
-        { n: "Nutella coffee", p: "295", d: "espresso, nutela, mleko, nesquick", img: "img/meni/nutella-coffee.svg" },
-        { n: "Caramel ice", p: "255", d: "karamela, espresso, mleko", img: "img/meni/caramel-ice.svg" },
+        { n: "Irish coffee", p: "290", d: "žuti šećer, Jameson, espresso, slatka pavlaka, muskatni orah", img: "img/meni/irish-coffee.webp" },
+        { n: "Mocha", p: "350", d: "espresso, topla čokolada, mleko, šlag", img: "img/meni/mocha.webp" },
+        { n: "Ice coffee", p: "275", d: "espresso, led, mleko, sladoled od vanile, šlag", img: "img/meni/ice-coffee.webp" },
+        { n: "Nutella coffee", p: "295", d: "espresso, nutela, mleko, nesquick", img: "img/meni/nutella-coffee.webp" },
+        { n: "Caramel ice", p: "255", d: "karamela, espresso, mleko", img: "img/meni/caramel-ice.webp" },
       ] },
     ],
   },
@@ -45,9 +45,9 @@ const MENU = [
     id: "topli", label: "Topli napici", icon: "topli",
     groups: [
       { title: "Topli napici", items: [
-        { n: "Čajevi", p: "165", d: "selekcija čajeva", img: "img/meni/cajevi.svg" },
-        { n: "Topla čokolada", p: "180", d: "crna i bela", img: "img/meni/topla-cokolada.svg" },
-        { n: "Nesquick", p: "160", img: "img/meni/nesquick.svg" },
+        { n: "Čajevi", p: "165", d: "selekcija čajeva", img: "img/meni/cajevi.webp" },
+        { n: "Topla čokolada", p: "180", d: "crna i bela", img: "img/meni/topla-cokolada.webp" },
+        { n: "Nesquick", p: "160", img: "img/meni/nesquick.webp" },
       ] },
     ],
   },
@@ -55,26 +55,26 @@ const MENU = [
     id: "hladni", label: "Hladni napici", icon: "hladni",
     groups: [
       { title: "Sveže ceđeni sokovi", items: [
-        { n: "Pomorandža", v: "0,3", p: "230", img: "img/meni/pomorandza.svg" },
-        { n: "Limunada", v: "0,3", p: "200", img: "img/meni/limunada.svg" },
-        { n: "Limunana", v: "0,3", p: "210", img: "img/meni/limunana.svg" },
-        { n: "Grejp", v: "0,3", p: "235", img: "img/meni/grejp.svg" },
-        { n: "Vitamin mix", v: "0,3", p: "265", d: "limun, pomorandža, grejp", img: "img/meni/vitamin-mix.svg" },
-        { n: "Malina", v: "0,2", p: "290", img: "img/meni/malina.svg" },
+        { n: "Pomorandža", v: "0,3", p: "230", img: "img/meni/pomorandza.webp" },
+        { n: "Limunada", v: "0,3", p: "200", img: "img/meni/limunada.webp" },
+        { n: "Limunana", v: "0,3", p: "210", img: "img/meni/limunana.webp" },
+        { n: "Grejp", v: "0,3", p: "235", img: "img/meni/grejp.webp" },
+        { n: "Vitamin mix", v: "0,3", p: "265", d: "limun, pomorandža, grejp", img: "img/meni/vitamin-mix.webp" },
+        { n: "Malina", v: "0,2", p: "290", img: "img/meni/malina.webp" },
       ] },
       { title: "Šejkovi", items: [
-        { n: "Plazma", v: "0,3", p: "275", d: "mleko, slatka pavlaka, plazma, šlag", img: "img/meni/plazma.svg" },
-        { n: "Plazma-banana", v: "0,3", p: "285", d: "mleko, slatka pavlaka, plazma, banana, šlag", img: "img/meni/plazma-banana.svg" },
-        { n: "Oreo", v: "0,3", p: "295", d: "mleko, sladoled vanila, oreo, čokolada ili nesquick", img: "img/meni/oreo.svg" },
+        { n: "Plazma", v: "0,3", p: "275", d: "mleko, slatka pavlaka, plazma, šlag", img: "img/meni/plazma.webp" },
+        { n: "Plazma-banana", v: "0,3", p: "285", d: "mleko, slatka pavlaka, plazma, banana, šlag", img: "img/meni/plazma-banana.webp" },
+        { n: "Oreo", v: "0,3", p: "295", d: "mleko, sladoled vanila, oreo, čokolada ili nesquick", img: "img/meni/oreo.webp" },
       ] },
       { title: "Smuti", items: [
-        { n: "Spicy peachy", v: "0,3", p: "305", d: "breskva, đumbir, pomorandža, med", img: "img/meni/spicy-peachy.svg" },
-        { n: "Pinky", v: "0,3", p: "305", d: "malina, ananas, med, soda", img: "img/meni/pinky.svg" },
-        { n: "Blueberry", v: "0,3", p: "305", d: "borovnica, sladoled vanila, banana, jabuka", img: "img/meni/blueberry.svg" },
+        { n: "Spicy peachy", v: "0,3", p: "305", d: "breskva, đumbir, pomorandža, med", img: "img/meni/spicy-peachy.webp" },
+        { n: "Pinky", v: "0,3", p: "305", d: "malina, ananas, med, soda", img: "img/meni/pinky.webp" },
+        { n: "Blueberry", v: "0,3", p: "305", d: "borovnica, sladoled vanila, banana, jabuka", img: "img/meni/blueberry.webp" },
       ] },
       { title: "Domaći ledeni čajevi", items: [
-        { n: "Passion fruit", v: "0,3", p: "245", d: "sirup od čaja, ceđeni limun, pire od marakuje", img: "img/meni/passion-fruit.svg" },
-        { n: "Strawberry", v: "0,3", p: "245", d: "sirup od čaja, ceđeni limun, pire od jagode", img: "img/meni/strawberry.svg" },
+        { n: "Passion fruit", v: "0,3", p: "245", d: "sirup od čaja, ceđeni limun, pire od marakuje", img: "img/meni/passion-fruit.webp" },
+        { n: "Strawberry", v: "0,3", p: "245", d: "sirup od čaja, ceđeni limun, pire od jagode", img: "img/meni/strawberry.webp" },
       ] },
     ],
   },
@@ -82,21 +82,21 @@ const MENU = [
     id: "sokovi", label: "Sokovi i voda", icon: "sokovi",
     groups: [
       { title: "Bezalkoholna pića", items: [
-        { n: "Cockta", v: "0,25", p: "175", img: "img/meni/cockta.svg" },
-        { n: "Coca Cola / Coca Cola Zero", v: "0,25", p: "170", img: "img/meni/coca-cola-coca-cola-zero.svg" },
-        { n: "Schweppes", v: "0,25", p: "170", d: "tonic, bitter lemon", img: "img/meni/schweppes.svg" },
-        { n: "Fanta orange", v: "0,25", p: "170", img: "img/meni/fanta-orange.svg" },
-        { n: "Sprite", v: "0,25", p: "170", img: "img/meni/sprite.svg" },
-        { n: "Negazirani sokovi", v: "0,2", p: "180", d: "jabuka, jagoda, breskva, pomorandža, borovnica", img: "img/meni/negazirani-sokovi.svg" },
-        { n: "Ice tea", v: "0,2", p: "180", img: "img/meni/ice-tea.svg" },
-        { n: "Orangina", v: "0,25", p: "190", img: "img/meni/orangina.svg" },
-        { n: "Red Bull", v: "0,25", p: "310", img: "img/meni/red-bull.svg" },
-        { n: "Cedevita", v: "0,3", p: "155", d: "pomorandža, limun", img: "img/meni/cedevita.svg" },
+        { n: "Cockta", v: "0,25", p: "175", img: "img/meni/cockta.webp" },
+        { n: "Coca Cola / Coca Cola Zero", v: "0,25", p: "170", img: "img/meni/coca-cola-coca-cola-zero.webp" },
+        { n: "Schweppes", v: "0,25", p: "170", d: "tonic, bitter lemon", img: "img/meni/schweppes.webp" },
+        { n: "Fanta orange", v: "0,25", p: "170", img: "img/meni/fanta-orange.webp" },
+        { n: "Sprite", v: "0,25", p: "170", img: "img/meni/sprite.webp" },
+        { n: "Negazirani sokovi", v: "0,2", p: "180", d: "jabuka, jagoda, breskva, pomorandža, borovnica", img: "img/meni/negazirani-sokovi.webp" },
+        { n: "Ice tea", v: "0,2", p: "180", img: "img/meni/ice-tea.webp" },
+        { n: "Orangina", v: "0,25", p: "190", img: "img/meni/orangina.webp" },
+        { n: "Red Bull", v: "0,25", p: "310", img: "img/meni/red-bull.webp" },
+        { n: "Cedevita", v: "0,3", p: "155", d: "pomorandža, limun", img: "img/meni/cedevita.webp" },
       ] },
       { title: "Mineralne vode", items: [
-        { n: "Rosa negazirana", v: "0,33", p: "135", img: "img/meni/rosa-negazirana.svg" },
-        { n: "Römerquelle gazirana", v: "0,33", p: "145", img: "img/meni/romerquelle-gazirana.svg" },
-        { n: "Römerquelle limunska trava", v: "0,33", p: "150", img: "img/meni/romerquelle-limunska-trava.svg" },
+        { n: "Rosa negazirana", v: "0,33", p: "135", img: "img/meni/rosa-negazirana.webp" },
+        { n: "Römerquelle gazirana", v: "0,33", p: "145", img: "img/meni/romerquelle-gazirana.webp" },
+        { n: "Römerquelle limunska trava", v: "0,33", p: "150", img: "img/meni/romerquelle-limunska-trava.webp" },
       ] },
     ],
   },
@@ -215,7 +215,7 @@ const MENU_ICONS = {
 
   const addons = (g) => `<div class="maddons">
       <p class="maddons__title">${icon("dodatak")}${esc(g.title)}</p>
-      <ul class="maddons__list">${g.items.map((it) => `<li>${icon(it.icon)}<span><b>${esc(it.n)}</b>${esc(it.p)} din</span></li>`).join("")}</ul>
+      <ul class="maddons__list">${g.items.map((it) => `<li>${it.img ? `<img class="maddons__img" src="${esc(it.img)}" alt="" width="48" height="48" loading="lazy" decoding="async">` : icon(it.icon)}<span><b>${esc(it.n)}</b>${esc(it.p)} din</span></li>`).join("")}</ul>
     </div>`;
 
   tabsEl.innerHTML = MENU.map((c, i) =>
