@@ -157,11 +157,13 @@
             <span class="places__name">Zrno kafe</span>
             <span class="places__addr">Titova 2, Železnik</span>
             <a class="places__map" href="https://www.google.com/maps/search/?api=1&amp;query=Zrno%20kafe%20Titova%202%20%C5%BDeleznik%20Beograd" target="_blank" rel="noopener">Otvori mapu ↗</a>
+            <span class="places__social"><a href="https://www.tiktok.com/@zrno.kafee" target="_blank" rel="noopener">TikTok</a></span>
           </li>
           <li>
             <span class="places__name">Zrno kafe 2</span>
             <span class="places__addr">Aleksandra Dubčeka 9a, Zemun (Retenzija)</span>
             <a class="places__map" href="https://www.google.com/maps/search/?api=1&amp;query=Aleksandra%20Dub%C4%8Deka%209a%20Zemun%20Beograd" target="_blank" rel="noopener">Otvori mapu ↗</a>
+            <span class="places__social"><a href="https://www.instagram.com/zrnokafefamily/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@zrnokafefamily" target="_blank" rel="noopener">TikTok</a></span>
           </li>
         </ul>
       </div>
@@ -233,9 +235,20 @@
   <div class="wrap footer__inner">
     <img class="footer__logo" src="img/logo.webp" alt="Zrno kafe" width="430" height="600" loading="lazy">
     <p>© 2026 Zrno kafe · Železnik i Zemun</p>
-    <nav aria-label="Društvene mreže"><a href="#">Instagram</a><a href="#">TikTok</a></nav>
+    <nav class="footer__social" aria-label="Društvene mreže">
+      <div><span>Zrno kafe · Železnik</span><a href="https://www.tiktok.com/@zrno.kafee" target="_blank" rel="noopener">TikTok</a></div>
+      <div><span>Zrno kafe 2 · Zemun</span><a href="https://www.instagram.com/zrnokafefamily/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@zrnokafefamily" target="_blank" rel="noopener">TikTok</a></div>
+    </nav>
   </div>
 </footer>
+
+<button class="totop" id="toTop" type="button" aria-label="Nazad na vrh" title="Nazad na vrh">
+  <svg class="totop__ring" viewBox="0 0 48 48" aria-hidden="true">
+    <circle class="totop__track" cx="24" cy="24" r="22.5"/>
+    <circle class="totop__fill" id="toTopFill" cx="24" cy="24" r="22.5" pathLength="100"/>
+  </svg>
+  <svg class="totop__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
 
 <script src="menu.js"></script>
 <script src="script.js"></script>

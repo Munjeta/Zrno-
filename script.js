@@ -167,6 +167,25 @@
 
   /* Menu tabs and price cards are built in menu.js */
 
+  /* ================= Back to top ================= */
+  // The ring fills from 0 to 100 % between the top and the bottom of the page.
+  const toTop = document.getElementById("toTop");
+  const toTopFill = document.getElementById("toTopFill");
+  const updateToTop = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+    toTopFill.style.strokeDashoffset = String(100 - p * 100);
+    toTop.classList.toggle("is-shown", window.scrollY > window.innerHeight * 0.6);
+  };
+  window.addEventListener("scroll", updateToTop, { passive: true });
+  window.addEventListener("resize", updateToTop);
+  updateToTop();
+  toTop.addEventListener("click", () => {
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+    document.querySelector("#nav .logo").focus({ preventScroll: true });
+  });
+
   /* ================= Reveal on scroll + counters ================= */
   const io = new IntersectionObserver((entries) => {
     for (const e of entries) {
