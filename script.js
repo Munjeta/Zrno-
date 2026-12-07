@@ -165,20 +165,7 @@
     lastY = y;
   }, { passive: true });
 
-  /* ================= Menu tabs ================= */
-  const tabs = [...document.querySelectorAll(".tab")];
-  const panels = [...document.querySelectorAll(".menu__grid")];
-  tabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      tabs.forEach((t) => { t.classList.toggle("is-active", t === tab); t.setAttribute("aria-selected", t === tab); });
-      panels.forEach((p) => {
-        const on = p.dataset.panel === tab.dataset.tab;
-        p.hidden = !on;
-        p.classList.remove("is-entering");
-        if (on) { void p.offsetWidth; p.classList.add("is-entering"); }
-      });
-    });
-  });
+  /* Menu tabs and price cards are built in menu.js */
 
   /* ================= Reveal on scroll + counters ================= */
   const io = new IntersectionObserver((entries) => {
@@ -210,12 +197,13 @@
 
   /* ================= Open now ================= */
   const openNow = document.getElementById("openNow");
-  const hours = { 0: [9, 20], 1: [7, 22], 2: [7, 22], 3: [7, 22], 4: [7, 22], 5: [7, 22], 6: [8, 23] };
+  // [opens, closes] per day, 0 = Sunday. 24 means midnight. Same in both places.
+  const hours = { 0: [8, 24], 1: [8, 24], 2: [8, 24], 3: [8, 24], 4: [8, 24], 5: [8, 24], 6: [8, 24] };
   const now = new Date();
   const [o, c] = hours[now.getDay()];
   const h = now.getHours() + now.getMinutes() / 60;
   const isOpen = h >= o && h < c;
-  openNow.textContent = isOpen ? `Sada otvoreno, do ${c}h` : `Sada zatvoreno, otvaramo u ${String(o).padStart(2, "0")}h`;
+  openNow.textContent = isOpen ? `Sada otvoreno, do ${c === 24 ? "ponoći" : c + "h"}` : `Sada zatvoreno, otvaramo u ${String(o).padStart(2, "0")}h`;
   openNow.classList.toggle("is-open", isOpen);
 
   /* ================= Reservation ================= */
@@ -304,8 +292,10 @@
     }
     const when = `${DAYS[day.getDay()]}, ${day.getDate()}.${day.getMonth() + 1}.${day.getFullYear()}. u ${timeEl.value}`;
     const people = guests === 1 ? "1 osoba" : guests < 5 ? `${guests} osobe` : `${guests} osoba`;
-    const subject = `Rezervacija: ${when}, ${people}`;
+    const place = form.elements.lokal.value;
+    const subject = `Rezervacija (${place.split(",")[0]}): ${when}, ${people}`;
     const body = [
+      `Lokal: ${place}`,
       `Ime: ${name.value.trim()}`, `Telefon: ${phone.value.trim()}`,
       `Termin: ${when}`, `Broj osoba: ${guests}`, "", form.elements.napomena.value.trim(),
     ].join("\n");

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Zrno · kafeterija</title>
-<meta name="description" content="Zrno je kafeterija u kojoj se kafa melje na licu mesta. Espresso, kapućino, ledene kafe i domaći kolači.">
+<title>Zrno kafe · Železnik i Zemun</title>
+<meta name="description" content="Zrno kafe: kafa, sveže ceđeni sokovi, šejkovi i kokteli. Titova 2 u Železniku i Aleksandra Dubčeka 9a u Zemunu, svaki dan od 08 do 00h.">
 <meta name="theme-color" content="#1a0f0a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='32' cy='32' rx='20' ry='27' fill='%23ff6a2b' transform='rotate(-25 32 32)'/%3E%3Cpath d='M24 10c10 12 6 30 16 44' stroke='%231a0f0a' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,8 +97,8 @@
   <!-- ===== MARQUEE ===== -->
   <div class="marquee" aria-hidden="true">
     <div class="marquee__track">
-      <span>Espresso</span><b>✺</b><span>Kapućino</span><b>✺</b><span>Flat white</span><b>✺</b><span>Ledena kafa</span><b>✺</b><span>Matcha</span><b>✺</b><span>Kroasani</span><b>✺</b>
-      <span>Espresso</span><b>✺</b><span>Kapućino</span><b>✺</b><span>Flat white</span><b>✺</b><span>Ledena kafa</span><b>✺</b><span>Matcha</span><b>✺</b><span>Kroasani</span><b>✺</b>
+      <span>Espresso</span><b>✺</b><span>Cappuccino</span><b>✺</b><span>Ice coffee</span><b>✺</b><span>Šejkovi</span><b>✺</b><span>Limunada</span><b>✺</b><span>Aperol spritz</span><b>✺</b>
+      <span>Espresso</span><b>✺</b><span>Cappuccino</span><b>✺</b><span>Ice coffee</span><b>✺</b><span>Šejkovi</span><b>✺</b><span>Limunada</span><b>✺</b><span>Aperol spritz</span><b>✺</b>
     </div>
   </div>
 
@@ -110,35 +110,11 @@
         <h2 class="section-title">Šta ćeš <em>danas?</em></h2>
       </div>
 
-      <div class="tabs reveal" role="tablist" aria-label="Kategorije menija">
-        <button class="tab is-active" role="tab" aria-selected="true" data-tab="topla">Topla kafa</button>
-        <button class="tab" role="tab" aria-selected="false" data-tab="hladna">Hladno</button>
-        <button class="tab" role="tab" aria-selected="false" data-tab="slatko">Slatko</button>
-      </div>
-
-      <div class="menu__grid" data-panel="topla">
-        <article class="item reveal" style="--c:#ff6a2b"><div class="item__top"><h3>Espresso</h3><span class="price">180</span></div><p>Dupli shot, gust i čokoladan.</p><span class="tag">Klasik</span></article>
-        <article class="item reveal" style="--c:#ffb627"><div class="item__top"><h3>Kapućino</h3><span class="price">250</span></div><p>Espresso, svilena pena i malo kakaa.</p><span class="tag">Najtraženije</span></article>
-        <article class="item reveal" style="--c:#e8445a"><div class="item__top"><h3>Flat white</h3><span class="price">290</span></div><p>Dva shota, tanak sloj mleka.</p></article>
-        <article class="item reveal" style="--c:#7bc47f"><div class="item__top"><h3>Kafa sa ovsenim</h3><span class="price">310</span></div><p>Bilo koji napitak sa ovsenim mlekom.</p><span class="tag">Veganski</span></article>
-        <article class="item reveal" style="--c:#c77dff"><div class="item__top"><h3>Mokka</h3><span class="price">320</span></div><p>Espresso, tamna čokolada i mleko.</p></article>
-        <article class="item reveal" style="--c:#4cc9f0"><div class="item__top"><h3>Filter dana</h3><span class="price">270</span></div><p>Pitaj šta danas kaplje. Menja se svakog jutra.</p></article>
-      </div>
-
-      <div class="menu__grid" data-panel="hladna" hidden>
-        <article class="item" style="--c:#4cc9f0"><div class="item__top"><h3>Ledena kafa</h3><span class="price">320</span></div><p>Espresso, mleko, led i sladoled od vanile.</p><span class="tag">Leto</span></article>
-        <article class="item" style="--c:#ff6a2b"><div class="item__top"><h3>Cold brew</h3><span class="price">300</span></div><p>Natapan 18 sati. Blag i osvežavajući.</p></article>
-        <article class="item" style="--c:#ffb627"><div class="item__top"><h3>Espresso tonik</h3><span class="price">340</span></div><p>Tonik, led, kriška pomorandže i dupli shot.</p><span class="tag">Novo</span></article>
-        <article class="item" style="--c:#7bc47f"><div class="item__top"><h3>Ledena matcha</h3><span class="price">340</span></div><p>Japanska matcha i ovseno mleko.</p></article>
-      </div>
-
-      <div class="menu__grid" data-panel="slatko" hidden>
-        <article class="item" style="--c:#ffb627"><div class="item__top"><h3>Kroasan</h3><span class="price">220</span></div><p>Puter, 27 slojeva, pečen svako jutro.</p></article>
-        <article class="item" style="--c:#e8445a"><div class="item__top"><h3>Banana hleb</h3><span class="price">260</span></div><p>Domaći, sa orasima i tamnom čokoladom.</p><span class="tag">Domaće</span></article>
-        <article class="item" style="--c:#c77dff"><div class="item__top"><h3>Čizkejk</h3><span class="price">350</span></div><p>Baskijski, zagoreo baš koliko treba.</p></article>
-        <article class="item" style="--c:#ff6a2b"><div class="item__top"><h3>Cimet rolnica</h3><span class="price">240</span></div><p>Topla, sa glazurom od krem sira.</p></article>
-      </div>
-      <p class="menu__note reveal">Sve cene su u dinarima.</p>
+      <!-- Tabs and price cards are built by menu.js from the price list in that file. -->
+      <div class="tabs reveal" id="menuTabs" role="tablist" aria-label="Kategorije menija"></div>
+      <div id="menuPanels"></div>
+      <noscript><p class="menu__note">Za prikaz cenovnika uključi JavaScript.</p></noscript>
+      <p class="menu__note reveal">Sve cene su u dinarima. Količine su u litrima.</p>
     </div>
   </section>
 
@@ -146,8 +122,8 @@
   <section class="story" id="prica">
     <div class="wrap story__grid">
       <div class="story__media reveal">
-        <img src="frames/frame_110.webp" alt="Zrna kafe u mlinu" loading="lazy" width="1280" height="720">
-        <img class="story__media-small" src="frames/frame_190.webp" alt="Espresso se sipa u belu šolju" loading="lazy" width="1280" height="720">
+        <img class="story__media-main" src="img/zrno-kafe-natpis.webp" alt="Osvetljen natpis Zrno kafe sa šoljom na zidu od cigle" loading="lazy" width="720" height="907">
+        <img class="story__media-small" src="img/latte-art.webp" alt="Barista sipa mleko u espresso i pravi latte art" loading="lazy" width="1440" height="1800">
         <span class="sticker">sveže<br>mleveno</span>
       </div>
       <div class="story__text">
@@ -169,17 +145,25 @@
       <div class="visit__card visit__card--hours reveal">
         <h3>Radno vreme</h3>
         <ul class="hours">
-          <li><span>Ponedeljak – petak</span><b>07 – 22h</b></li>
-          <li><span>Subota</span><b>08 – 23h</b></li>
-          <li><span>Nedelja</span><b>09 – 20h</b></li>
+          <li><span>Ponedeljak – nedelja</span><b>08 – 00h</b></li>
         </ul>
+        <p>Isto radno vreme u oba lokala.</p>
         <p class="open-now" id="openNow"></p>
       </div>
       <div class="visit__card visit__card--where reveal">
         <h3>Gde smo</h3>
-        <p class="big">Ulica Zrna 12<br>Beograd</p>
-        <p>Na uglu, ona narandžasta vrata.</p>
-        <a class="btn btn--dark" href="tel:+381110000000">Pozovi nas</a>
+        <ul class="places">
+          <li>
+            <span class="places__name">Zrno kafe</span>
+            <span class="places__addr">Titova 2, Železnik</span>
+            <a class="places__map" href="https://www.google.com/maps/search/?api=1&amp;query=Zrno%20kafe%20Titova%202%20%C5%BDeleznik%20Beograd" target="_blank" rel="noopener">Otvori mapu ↗</a>
+          </li>
+          <li>
+            <span class="places__name">Zrno kafe 2</span>
+            <span class="places__addr">Aleksandra Dubčeka 9a, Zemun (Retenzija)</span>
+            <a class="places__map" href="https://www.google.com/maps/search/?api=1&amp;query=Aleksandra%20Dub%C4%8Deka%209a%20Zemun%20Beograd" target="_blank" rel="noopener">Otvori mapu ↗</a>
+          </li>
+        </ul>
       </div>
       <div class="visit__card visit__card--cta reveal">
         <h3>Dođi na kafu</h3>
@@ -194,11 +178,16 @@
         <div class="reserve__copy">
           <p class="eyebrow">Rezervacija</p>
           <h2 class="section-title section-title--light">Sačuvaj <em>svoj sto.</em></h2>
-          <p>Izaberi dan, vreme i broj osoba. Rezervacija važi kad ti je potvrdimo odgovorom.</p>
-          <p class="reserve__alt">Žuriš? <a href="tel:+381110000000">Pozovi nas</a> i sto je tvoj za minut.</p>
+          <p>Izaberi lokal, dan, vreme i broj osoba. Rezervacija važi kad ti je potvrdimo odgovorom.</p>
+          <img class="reserve__photo" src="img/kapucino-kasika.webp" alt="Pena od mleka se kašičicom sipa u kapućino" loading="lazy" width="1440" height="1800">
         </div>
 
         <form class="reserve__form" id="reserveForm" novalidate>
+          <fieldset class="field field--wide pick">
+            <legend class="label">Lokal</legend>
+            <label><input type="radio" name="lokal" value="Zrno kafe, Titova 2, Železnik" checked><span><b>Zrno kafe</b>Titova 2, Železnik</span></label>
+            <label><input type="radio" name="lokal" value="Zrno kafe 2, Aleksandra Dubčeka 9a, Zemun"><span><b>Zrno kafe 2</b>Dubčeka 9a, Zemun</span></label>
+          </fieldset>
           <div class="field">
             <label for="r-datum">Dan</label>
             <input id="r-datum" name="datum" type="date" required aria-describedby="e-datum">
@@ -215,7 +204,7 @@
               <button type="button" id="guestsMinus" aria-label="Jedna osoba manje">−</button>
               <output id="guestsOut" aria-live="polite">2</output>
               <button type="button" id="guestsPlus" aria-label="Jedna osoba više">+</button>
-              <span class="stepper__hint" id="guestsHint">Za više od 8 osoba nas pozovi.</span>
+              <span class="stepper__hint" id="guestsHint">Za veće društvo napiši broj u napomeni.</span>
             </div>
           </div>
           <div class="field">
@@ -243,11 +232,12 @@
 <footer class="footer">
   <div class="wrap footer__inner">
     <span class="footer__big">Zrno</span>
-    <p>© 2026 Zrno kafeterija · Pravljeno sa puno kofeina</p>
+    <p>© 2026 Zrno kafe · Železnik i Zemun</p>
     <nav aria-label="Društvene mreže"><a href="#">Instagram</a><a href="#">TikTok</a></nav>
   </div>
 </footer>
 
+<script src="menu.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
