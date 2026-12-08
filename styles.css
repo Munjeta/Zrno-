@@ -381,7 +381,7 @@ em { font-style: italic; color: var(--orange); }
 .gallery__title em { color: var(--espresso); font-weight: 500; }
 .gallery__grid {
   list-style: none; margin: 0; padding: 0;
-  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: clamp(150px, 17vw, 230px); gap: 1rem;
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: clamp(150px, 17vw, 230px); grid-auto-flow: dense; gap: 1rem;
 }
 .gallery__item { min-width: 0; }
 .g--big { grid-column: span 2; grid-row: span 2; }
