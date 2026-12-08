@@ -144,6 +144,13 @@ em { font-style: italic; color: var(--orange); }
 .chapter--left { left: clamp(1.25rem, 6vw, 6rem); }
 .chapter--right { right: clamp(1.25rem, 6vw, 6rem); }
 .chapter--left h2, .chapter--right h2 { font-size: clamp(2rem, 4vw, 3.4rem); line-height: .95; margin: 0 0 .9rem; }
+.chapter__title--zlatno { color: var(--mustard); }
+.chapter__title--narandzasto { color: var(--orange); }
+.chapter__title--preliv {
+  color: var(--mustard);
+  background: linear-gradient(100deg, var(--mustard) 10%, var(--orange) 90%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
 .chapter p { margin: 0; font-size: 1.08rem; line-height: 1.55; opacity: .9; }
 
 .chapter--outro { left: 0; right: 0; bottom: 12vh; text-align: center; padding: 0 1.25rem; }
