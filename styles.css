@@ -21,6 +21,8 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
+/* Nothing may stick out sideways (the tilted marquee did); clip keeps sticky elements working. */
+main { overflow-x: hidden; overflow-x: clip; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
 h1, h2, h3 { font-family: var(--display); font-weight: 800; margin: 0; letter-spacing: -.02em; }
