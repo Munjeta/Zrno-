@@ -154,15 +154,9 @@
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
   document.addEventListener("click", (e) => { if (!nav.contains(e.target)) setMenu(false); });
 
-  let lastY = window.scrollY;
+  // The header stays glued to the top; past the hero it turns solid.
   window.addEventListener("scroll", () => {
-    const y = window.scrollY;
-    const pastHero = y > section.offsetHeight - window.innerHeight;
-    nav.classList.toggle("is-solid", pastHero);
-    if (nav.classList.contains("is-open")) { lastY = y; return; }
-    nav.classList.toggle("is-hidden", pastHero && y > lastY + 4);
-    if (y < lastY - 4 || !pastHero) nav.classList.remove("is-hidden");
-    lastY = y;
+    nav.classList.toggle("is-solid", window.scrollY > section.offsetHeight - window.innerHeight);
   }, { passive: true });
 
   /* Menu tabs and price cards are built in menu.js */

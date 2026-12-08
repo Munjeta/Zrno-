@@ -247,10 +247,7 @@ const MENU_ICONS = {
   // Bring the start of the chosen category up under the sticky category bar.
   const scrollToPanel = (panel) => {
     const panelY = panel.getBoundingClientRect().top + window.scrollY;
-    let barTop = barEl ? parseFloat(getComputedStyle(barEl).top || 0) : 0;
-    // Scrolling up brings the site header back, which pushes the sticky bar down.
-    const nav = document.getElementById("nav");
-    if (barEl && nav && panelY < window.scrollY) barTop = Math.max(barTop, nav.offsetTop + nav.offsetHeight + 10);
+    const barTop = barEl ? parseFloat(getComputedStyle(barEl).top || 0) : 0;
     const barBottom = barEl ? barEl.getBoundingClientRect().height + barTop : 0;
     const target = panelY - barBottom - 12;
     if (Math.abs(target - window.scrollY) < 8) return;
