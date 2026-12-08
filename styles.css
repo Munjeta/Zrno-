@@ -261,6 +261,7 @@ em { font-style: italic; color: var(--orange); }
   scrollbar-width: none;
 }
 .menu__tabs::-webkit-scrollbar { display: none; }
+.menu__pick { display: none; }
 .mtab {
   flex: none; display: inline-flex; align-items: center; gap: .5rem; white-space: nowrap;
   min-height: 44px; padding: .55rem .95rem; border-radius: 999px;
@@ -333,8 +334,28 @@ em { font-style: italic; color: var(--orange); }
 @media (max-width: 640px) {
   .menu__wrap { width: min(1320px, 100% - 1.5rem); }
   .menu__bar { margin: 0 -.75rem 1.8rem; padding: .5rem 0; border-radius: 0; }
-  .menu__tabs { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; padding: .15rem .75rem; scroll-padding-inline: .75rem; }
-  .mtab { min-height: 44px; padding: .5rem .9rem; font-size: .88rem; }
+  /* phones: category dropdown instead of a sideways-scrolling row */
+  .menu__bar { padding: .5rem .75rem; }
+  .menu__pick {
+    display: flex; align-items: center; gap: .7rem; width: 100%; min-height: 52px; padding: .45rem .6rem .45rem 1rem;
+    font: inherit; color: var(--m-bg); background: var(--m-ink); border: 0; border-radius: 16px; cursor: pointer; text-align: left;
+  }
+  .menu__pick .micon { width: 1.35rem; height: 1.35rem; }
+  .menu__pick-label { flex: 1; display: grid; font-weight: 700; font-size: 1rem; line-height: 1.15; }
+  .menu__pick-label small { font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .6; }
+  .menu__pick-arrow { width: 2.2rem !important; height: 2.2rem !important; padding: .45rem; border-radius: 50%; background: rgba(248, 240, 228, .14); transition: transform .3s var(--ease); }
+  .menu__bar.is-open .menu__pick-arrow { transform: rotate(180deg); }
+  .menu__tabs {
+    position: absolute; left: .75rem; right: .75rem; top: calc(100% - .1rem);
+    display: grid; grid-template-columns: 1fr 1fr; gap: .45rem; padding: .6rem;
+    background: var(--m-card); border: 1px solid var(--m-line); border-radius: 18px;
+    box-shadow: 0 22px 40px -18px rgba(33, 22, 15, .45);
+    opacity: 0; visibility: hidden; transform: translateY(-6px);
+    transition: opacity .25s var(--ease), transform .3s var(--ease), visibility 0s .25s;
+  }
+  .menu__bar.is-open .menu__tabs { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+  .mtab { justify-content: flex-start; white-space: normal; min-height: 48px; padding: .55rem .75rem; border-radius: 14px; font-size: .88rem; line-height: 1.2; text-align: left; }
+  .mtab:hover { transform: none; box-shadow: none; }
   .mgrid { gap: .7rem; }
   .mcard { border-radius: 14px; }
   .mcard__body { padding: .7rem .75rem .85rem; }

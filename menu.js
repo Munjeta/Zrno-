@@ -235,6 +235,31 @@ const MENU_ICONS = {
   }).join("");
 
   const tabs = [...tabsEl.querySelectorAll(".mtab")];
+
+  // Phones: one button with the current category opens the full list (see .menu__pick in styles.css).
+  const pick = document.createElement("button");
+  pick.type = "button";
+  pick.className = "menu__pick";
+  pick.setAttribute("aria-expanded", "false");
+  pick.setAttribute("aria-controls", "menuTabs");
+  if (barEl) barEl.insertBefore(pick, tabsEl);
+  const setPick = (tab) => {
+    const c = MENU.find((x) => `tab-${x.id}` === tab.id);
+    pick.innerHTML = `${icon(c.icon)}<span class="menu__pick-label"><small>Kategorija</small>${esc(c.label)}</span><svg class="micon menu__pick-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>`;
+    pick.setAttribute("aria-label", `Kategorija: ${c.label}. Promeni kategoriju`);
+  };
+  const openList = (on) => {
+    if (!barEl) return;
+    barEl.classList.toggle("is-open", on);
+    pick.setAttribute("aria-expanded", String(on));
+    if (on) (tabs.find((t) => t.classList.contains("is-active")) || tabs[0]).focus({ preventScroll: true });
+  };
+  pick.addEventListener("click", () => openList(!barEl.classList.contains("is-open")));
+  document.addEventListener("click", (e) => { if (barEl && !barEl.contains(e.target)) openList(false); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && barEl?.classList.contains("is-open")) { openList(false); pick.focus(); }
+  });
+  setPick(tabs[0]);
   const reduce = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   // Keep the chosen tab visible in the sideways-scrolling row (phones).
@@ -246,7 +271,9 @@ const MENU_ICONS = {
 
   // Bring the start of the chosen category up under the sticky category bar.
   const scrollToPanel = (panel) => {
-    const panelY = panel.getBoundingClientRect().top + window.scrollY;
+    // Ignore the entry animation's slide (translateY) so the target is where the panel will rest.
+    const shift = new DOMMatrixReadOnly(getComputedStyle(panel).transform).m42 || 0;
+    const panelY = panel.getBoundingClientRect().top - shift + window.scrollY;
     const barTop = barEl ? parseFloat(getComputedStyle(barEl).top || 0) : 0;
     const barBottom = barEl ? barEl.getBoundingClientRect().height + barTop : 0;
     const target = panelY - barBottom - 12;
@@ -265,6 +292,9 @@ const MENU_ICONS = {
       p.classList.remove("is-entering");
       if (on) { void p.offsetWidth; p.classList.add("is-entering"); }
     });
+    setPick(tab);
+    const wasOpen = barEl?.classList.contains("is-open");
+    if (wasOpen && !focus) { openList(false); pick.focus({ preventScroll: true }); }
     if (focus) tab.focus({ preventScroll: true });
     centerTab(tab);
     if (scroll) scrollToPanel(document.getElementById(tab.getAttribute("aria-controls")));
