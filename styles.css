@@ -143,14 +143,8 @@ em { font-style: italic; color: var(--orange); }
 }
 .chapter--left { left: clamp(1.25rem, 6vw, 6rem); }
 .chapter--right { right: clamp(1.25rem, 6vw, 6rem); }
-.chapter--left h2, .chapter--right h2 { font-size: clamp(2rem, 4vw, 3.4rem); line-height: .95; margin: .6rem 0 .9rem; }
+.chapter--left h2, .chapter--right h2 { font-size: clamp(2rem, 4vw, 3.4rem); line-height: .95; margin: 0 0 .9rem; }
 .chapter p { margin: 0; font-size: 1.08rem; line-height: 1.55; opacity: .9; }
-.chapter__num {
-  display: inline-grid; place-items: center; width: 54px; height: 54px; border-radius: 50%;
-  background: var(--orange); color: var(--espresso); font-weight: 800; font-family: var(--display);
-  font-size: 1.15rem;
-}
-.chapter--right .chapter__num { background: var(--mustard); }
 
 .chapter--outro { left: 0; right: 0; bottom: 12vh; text-align: center; padding: 0 1.25rem; }
 .outro-title { font-size: clamp(3rem, 9vw, 8rem); line-height: .9; text-shadow: 0 8px 40px rgba(0,0,0,.5); }
