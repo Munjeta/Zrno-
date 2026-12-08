@@ -466,6 +466,18 @@ em { font-style: italic; color: var(--orange); }
 @keyframes pulse { 50% { box-shadow: 0 0 0 9px rgba(31,138,59,0); } }
 
 /* ---------- reservation ---------- */
+/* maps under the visit cards */
+.maps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; margin-top: 1.2rem; }
+.maps__card {
+  margin: 0; overflow: hidden; border-radius: 28px; background: #fff;
+  border: 2px solid var(--espresso); box-shadow: 6px 6px 0 var(--espresso);
+  display: flex; flex-direction: column;
+}
+.maps__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .8rem; padding: 1rem 1.4rem; border-bottom: 2px solid var(--espresso); }
+.maps__head b { font-family: var(--display); font-weight: 800; font-size: 1.3rem; }
+.maps__head span { font-weight: 600; opacity: .75; }
+.maps__frame { display: block; width: 100%; height: clamp(240px, 28vw, 340px); border: 0; filter: saturate(.85); }
+@media (max-width: 760px) { .maps { grid-template-columns: 1fr; } }
 .reserve {
   margin-top: 1.2rem; padding: clamp(1.5rem, 4vw, 3rem); border-radius: 28px; scroll-margin-top: 6rem;
   background: var(--espresso); color: var(--cream);
