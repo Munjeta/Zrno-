@@ -452,6 +452,9 @@ em { font-style: italic; color: var(--orange); }
 .places li:last-child { border-bottom: 0; padding-bottom: 0; }
 .places__name { font-family: var(--display); font-weight: 800; font-size: 1.45rem; line-height: 1.1; }
 .places__addr { font-weight: 600; line-height: 1.4; }
+.places__tel { justify-self: start; font-weight: 700; color: inherit; text-decoration: none; }
+.places__tel::before, .footer__tel::before { content: "☎\FE0E  "; opacity: .7; }
+.places__tel:hover { color: var(--orange); }
 .places__map { justify-self: start; margin-top: .3rem; font-weight: 800; color: var(--orange); text-decoration: none; }
 .places__map:hover { text-decoration: underline; }
 .hours { list-style: none; margin: 0; padding: 0; width: 100%; }
@@ -541,6 +544,7 @@ em { font-style: italic; color: var(--orange); }
 .footer__places { gap: 1.1rem; }
 .footer__places li { display: grid; gap: .15rem; font-size: .95rem; line-height: 1.4; }
 .footer__places span { opacity: .75; }
+.footer__places .footer__tel { margin-top: .1rem; font-size: .95rem; font-weight: 600; color: inherit; }
 .footer__places a { justify-self: start; margin-top: .15rem; font-size: .85rem; font-weight: 700; color: var(--latte); text-decoration: none; }
 .footer__menu a { font-weight: 600; text-decoration: none; opacity: .85; transition: color .2s, opacity .2s, padding .25s var(--ease); }
 .footer a:hover { color: var(--mustard); opacity: 1; }
