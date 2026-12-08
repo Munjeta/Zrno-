@@ -23,6 +23,7 @@
   <nav class="nav__links" id="navLinks" aria-label="Glavna navigacija">
     <a href="#meni">Meni</a>
     <a href="#prica">Priča</a>
+    <a href="#galerija">Galerija</a>
     <a href="#posetite">Posetite nas</a>
   </nav>
   <a class="btn btn--small nav__cta" href="#rezervacija">Rezerviši sto</a>
@@ -141,6 +142,61 @@
       </div>
     </div>
   </section>
+
+  <!-- ===== GALERIJA ===== -->
+  <section class="gallery" id="galerija">
+    <div class="wrap">
+      <div class="gallery__head reveal">
+        <p class="eyebrow eyebrow--dark">Galerija</p>
+        <h2 class="gallery__title">Svrati da vidiš <em>uživo.</em></h2>
+      </div>
+      <ul class="gallery__grid reveal">
+        <li class="gallery__item g--big">
+          <button class="gallery__btn" type="button" data-full="img/galerija/enterijer-uvece.webp" data-caption="Uveče kod nas">
+            <img src="img/galerija/enterijer-uvece-mala.webp" alt="Pun lokal uveče, ispod viseće rasvete i zida od cigle sa natpisom Zrno kafe" loading="lazy" decoding="async">
+            <span class="gallery__cap">Uveče kod nas</span>
+          </button>
+        </li>
+        <li class="gallery__item g--tall">
+          <button class="gallery__btn" type="button" data-full="img/galerija/latte-art-sank.webp" data-caption="Latte art">
+            <img src="img/galerija/latte-art-sank-mala.webp" alt="Dve kafe sa latte art crtežom na šanku, iza osvetljen natpis Zrno kafe" loading="lazy" decoding="async">
+            <span class="gallery__cap">Latte art</span>
+          </button>
+        </li>
+        <li class="gallery__item ">
+          <button class="gallery__btn" type="button" data-full="img/galerija/terasa-dan.webp" data-caption="Terasa preko dana">
+            <img src="img/galerija/terasa-dan-mala.webp" alt="Terasa pod pergolom i krošnjama drveća, preko dana" loading="lazy" decoding="async">
+            <span class="gallery__cap">Terasa preko dana</span>
+          </button>
+        </li>
+        <li class="gallery__item ">
+          <button class="gallery__btn" type="button" data-full="img/galerija/lokal-uvece.webp" data-caption="Zrno kafe uveče">
+            <img src="img/galerija/lokal-uvece-mala.webp" alt="Osvetljen natpis Zrno kafe i puna terasa uveče" loading="lazy" decoding="async">
+            <span class="gallery__cap">Zrno kafe uveče</span>
+          </button>
+        </li>
+        <li class="gallery__item g--wide">
+          <button class="gallery__btn" type="button" data-full="img/galerija/enterijer.webp" data-caption="Enterijer">
+            <img src="img/galerija/enterijer-mala.webp" alt="Enterijer sa sijalicama, posterima o kafi i gostima za stolovima" loading="lazy" decoding="async">
+            <span class="gallery__cap">Enterijer</span>
+          </button>
+        </li>
+        <li class="gallery__item g--wide">
+          <button class="gallery__btn" type="button" data-full="img/galerija/terasa-predvecerje.webp" data-caption="Terasa u predvečerje">
+            <img src="img/galerija/terasa-predvecerje-mala.webp" alt="Terasa sa grejalicama i cvećem u predvečerje" loading="lazy" decoding="async">
+            <span class="gallery__cap">Terasa u predvečerje</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Uvećana fotografija">
+    <button class="lightbox__close" type="button" aria-label="Zatvori">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Prethodna fotografija">‹</button>
+    <figure class="lightbox__fig"><img class="lightbox__img" src="" alt=""><figcaption class="lightbox__cap"></figcaption></figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Sledeća fotografija">›</button>
+  </dialog>
 
   <!-- ===== VISIT ===== -->
   <section class="visit" id="posetite">
@@ -292,5 +348,6 @@
 
 <script src="menu.js"></script>
 <script src="script.js"></script>
+<script src="gallery.js"></script>
 </body>
 </html>
