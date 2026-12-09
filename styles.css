@@ -679,6 +679,32 @@ em { font-style: italic; color: var(--orange); }
   .stats { grid-template-columns: 1fr; }
   .scroll-hint { display: none; }
   .totop { right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom)); width: 48px; height: 48px; }
+
+  /* phones: everything centred */
+  .chapter--left, .chapter--right { text-align: center; }
+  .mpanel__head::before { content: ""; flex: 1; height: 1px; background: var(--m-line); }
+  .mpanel__deco { display: none; }
+  .mgroup { text-align: center; }
+  .mcard__body { text-align: center; }
+  .mcard__head { align-items: center; }
+  .maddons { flex-direction: column; justify-content: center; text-align: center; }
+  .maddons__list { justify-content: center; }
+  .story__text { text-align: center; }
+  .story__text > p:not(.eyebrow) { margin-left: auto; margin-right: auto; }
+  .visit__card { align-items: center; text-align: center; }
+  .hours li { justify-content: center; }
+  .places li { justify-items: center; }
+  .places__tel, .places__map { justify-self: center; }
+  .places__social { justify-content: center; }
+  .maps__head { justify-content: center; text-align: center; }
+  .reserve__copy { text-align: center; }
+  .reserve__copy p:not(.eyebrow) { margin-left: auto; margin-right: auto; }
+  .field { align-items: center; text-align: center; }
+  .field input, .field select, .field textarea { width: 100%; }
+  .field.pick { align-items: stretch; }
+  .pick label span { text-align: center; }
+  .stepper { justify-content: center; }
+  .reserve__note { text-align: center; }
 }
 @media (max-width: 480px) {
   .reserve__form { grid-template-columns: 1fr; }
