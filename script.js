@@ -181,20 +181,17 @@
   });
 
   /* ================= Bottom tab bar (phones) ================= */
-  // Shows once the guest scrolls past the start; the pill follows the section in view.
-  // The hero has no tab, so there no pill is expanded.
+  // Always on screen; the pill follows the section in view ("Početna" = the coffee animation).
   const tabbar = document.getElementById("tabbar");
   const tabItems = [...tabbar.querySelectorAll("[data-spy]")];
-  const spyOrder = ["scrolly", "meni", "prica", "galerija", "posetite", "rezervacija"]
+  const spyOrder = ["scrolly", "meni", "prica", "galerija", "posetite"]
     .map((id) => document.getElementById(id)).filter(Boolean);
   let tabActive = null;
+  tabbar.classList.add("is-shown");
   const updateTabbar = () => {
-    tabbar.classList.toggle("is-shown", window.scrollY > window.innerHeight * 0.6);
     const line = window.innerHeight * 0.45;
-    let cur = null;
+    let cur = "scrolly";
     for (const el of spyOrder) if (el.getBoundingClientRect().top <= line) cur = el.id;
-    // at the very bottom the reservation is in view even if its top never reaches the line
-    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = "rezervacija";
     if (cur === tabActive) return;
     tabActive = cur;
     tabItems.forEach((a) => {
