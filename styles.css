@@ -625,6 +625,36 @@ em { font-style: italic; color: var(--orange); }
 .totop.is-shown { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
 .totop:hover, .totop:focus-visible { border-color: var(--orange); color: var(--mustard); }
 .totop:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+/* ---------- bottom tab bar (phones only) ---------- */
+.tabbar { display: none; }
+@media (max-width: 640px) {
+  .tabbar {
+    position: fixed; z-index: 60; left: .75rem; right: .75rem; bottom: calc(.75rem + env(safe-area-inset-bottom));
+    display: flex; gap: .3rem; padding: .35rem;
+    border-radius: 999px; background: rgba(26, 15, 10, .9);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 243, 227, .14);
+    box-shadow: 0 16px 34px -14px rgba(0, 0, 0, .65);
+    opacity: 0; visibility: hidden; transform: translateY(120%);
+    transition: opacity .35s var(--ease), transform .45s var(--ease), visibility 0s .45s;
+  }
+  .tabbar.is-shown { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+  .tabbar__item {
+    flex: 1 1 0; min-width: 0; height: 48px; display: flex; align-items: center; justify-content: center; gap: 0;
+    border-radius: 999px; color: rgba(255, 243, 227, .72); text-decoration: none;
+    font-weight: 800; font-size: .9rem; letter-spacing: -.01em;
+    transition: flex-grow .45s var(--ease), background-color .3s, color .3s, gap .45s var(--ease);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .tabbar__item svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .tabbar__item span { max-width: 0; overflow: hidden; white-space: nowrap; opacity: 0; transition: max-width .45s var(--ease), opacity .25s; }
+  .tabbar__item.is-active { flex-grow: 2.6; gap: .45rem; background: var(--orange); color: var(--espresso); }
+  .tabbar__item.is-active span { max-width: 6.5rem; opacity: 1; transition-delay: 0s, .12s; }
+  .tabbar__item:focus-visible { outline: 2px solid var(--mustard); outline-offset: 2px; }
+  .totop { display: none; }
+  .footer { padding-bottom: calc(6.5rem + env(safe-area-inset-bottom)); }
+}
+
 .totop__ring { position: absolute; inset: -1px; width: calc(100% + 2px); height: calc(100% + 2px); transform: rotate(-90deg); }
 .totop__ring circle { fill: none; stroke-width: 2; }
 .totop__track { stroke: rgba(255, 243, 227, .1); }

@@ -180,6 +180,33 @@
     document.querySelector("#nav .logo").focus({ preventScroll: true });
   });
 
+  /* ================= Bottom tab bar (phones) ================= */
+  // Shows once the guest scrolls past the start; the pill follows the section in view.
+  // "Priča" and the hero have no tab, so there no pill is expanded.
+  const tabbar = document.getElementById("tabbar");
+  const tabItems = [...tabbar.querySelectorAll("[data-spy]")];
+  const spyOrder = ["scrolly", "meni", "prica", "galerija", "posetite", "rezervacija"]
+    .map((id) => document.getElementById(id)).filter(Boolean);
+  let tabActive = null;
+  const updateTabbar = () => {
+    tabbar.classList.toggle("is-shown", window.scrollY > window.innerHeight * 0.6);
+    const line = window.innerHeight * 0.45;
+    let cur = null;
+    for (const el of spyOrder) if (el.getBoundingClientRect().top <= line) cur = el.id;
+    // at the very bottom the reservation is in view even if its top never reaches the line
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = "rezervacija";
+    if (cur === tabActive) return;
+    tabActive = cur;
+    tabItems.forEach((a) => {
+      const on = a.dataset.spy === cur;
+      a.classList.toggle("is-active", on);
+      if (on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+    });
+  };
+  window.addEventListener("scroll", updateTabbar, { passive: true });
+  window.addEventListener("resize", updateTabbar);
+  updateTabbar();
+
   /* ================= Reveal on scroll + counters ================= */
   const io = new IntersectionObserver((entries) => {
     for (const e of entries) {
