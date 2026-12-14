@@ -182,7 +182,7 @@
 
   /* ================= Bottom tab bar (phones) ================= */
   // Shows once the guest scrolls past the start; the pill follows the section in view.
-  // "Priča" and the hero have no tab, so there no pill is expanded.
+  // The hero has no tab, so there no pill is expanded.
   const tabbar = document.getElementById("tabbar");
   const tabItems = [...tabbar.querySelectorAll("[data-spy]")];
   const spyOrder = ["scrolly", "meni", "prica", "galerija", "posetite", "rezervacija"]
