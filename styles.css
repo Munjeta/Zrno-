@@ -476,6 +476,21 @@ em { font-style: italic; color: var(--orange); }
 .places__tel { justify-self: start; font-weight: 700; color: inherit; text-decoration: none; }
 .places__tel::before, .footer__tel::before { content: "☎\FE0E  "; opacity: .7; }
 .places__tel:hover { color: var(--orange); }
+.places__rating {
+  justify-self: start; display: inline-flex; align-items: center; flex-wrap: wrap; gap: .1rem .45rem;
+  margin: .1rem 0 .2rem; color: inherit; text-decoration: none; font-size: .92rem;
+}
+.places__rating b { font-family: var(--display); font-weight: 800; font-size: 1.05rem; }
+.places__rating-txt { font-weight: 700; opacity: .7; }
+.places__rating:hover .places__rating-txt { opacity: 1; color: var(--orange); }
+.stars { position: relative; display: inline-block; font-size: 1.05rem; line-height: 1; letter-spacing: .08em; color: rgba(26, 15, 10, .18); }
+.stars::before { content: "★★★★★"; }
+.stars::after {
+  content: "★★★★★"; position: absolute; inset: 0 auto 0 0; width: var(--fill, 100%);
+  overflow: hidden; white-space: nowrap; color: var(--mustard); -webkit-text-stroke: .5px #c98700;
+}
+.places__call { justify-self: start; margin: .45rem 0 .15rem; box-shadow: 0 4px 0 var(--espresso); border-color: var(--espresso); }
+.places__call svg { width: 1.05rem; height: 1.05rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
 .places__map { justify-self: start; margin-top: .3rem; font-weight: 800; color: var(--orange); text-decoration: none; }
 .places__map:hover { text-decoration: underline; }
 .hours { list-style: none; margin: 0; padding: 0; width: 100%; }
@@ -729,7 +744,8 @@ em { font-style: italic; color: var(--orange); }
   .open-now { display: block; }
   .open-now::before { display: inline-block; margin-right: .5rem; vertical-align: .1em; }
   .places li { justify-items: center; }
-  .places__tel, .places__map { justify-self: center; }
+  .places__tel, .places__map, .places__rating, .places__call { justify-self: center; }
+  .places__rating { justify-content: center; }
   .places__social { justify-content: center; }
   .maps__head { justify-content: center; text-align: center; }
   .reserve__copy { text-align: center; }
