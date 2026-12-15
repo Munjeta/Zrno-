@@ -60,6 +60,7 @@
    "servesCuisine": "Kafa",
    "priceRange": "110–470 RSD",
    "menu": "https://zrno-lovat.vercel.app/#meni",
+   "hasMenu": { "@id": "https://zrno-lovat.vercel.app/#cenovnik" },
    "acceptsReservations": true,
    "openingHoursSpecification": [
     {
@@ -103,6 +104,7 @@
    "servesCuisine": "Kafa",
    "priceRange": "110–470 RSD",
    "menu": "https://zrno-lovat.vercel.app/#meni",
+   "hasMenu": { "@id": "https://zrno-lovat.vercel.app/#cenovnik" },
    "acceptsReservations": true,
    "openingHoursSpecification": [
     {
@@ -127,6 +129,1191 @@
  ]
 }
 </script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://zrno-lovat.vercel.app/#pitanja",
+ "mainEntity": [
+  { "@type": "Question", "name": "Koje je radno vreme?", "acceptedAnswer": { "@type": "Answer", "text": "Radimo svakog dana od 08:00 do ponoći, isto u oba lokala." } },
+  { "@type": "Question", "name": "Gde se nalazite?", "acceptedAnswer": { "@type": "Answer", "text": "Imamo dva lokala: Zrno kafe je u Titovoj 2 u Železniku, a Zrno kafe 2 u Aleksandra Dubčeka 9a u Zemunu (Retenzija)." } },
+  { "@type": "Question", "name": "Mogu li da rezervišem sto?", "acceptedAnswer": { "@type": "Answer", "text": "Možeš. Popuni formu za rezervaciju na sajtu ili pozovi lokal u Železniku na 011 423 4811." } },
+  { "@type": "Question", "name": "Imate li biljno mleko?", "acceptedAnswer": { "@type": "Answer", "text": "Imamo sojino mleko, kao dodatak uz kafu za 25 din." } },
+  { "@type": "Question", "name": "Imate li kafu bez kofeina?", "acceptedAnswer": { "@type": "Answer", "text": "Imamo, Molinari decafe za 155 din." } },
+  { "@type": "Question", "name": "Služite li alkoholna pića?", "acceptedAnswer": { "@type": "Answer", "text": "Da: pivo, vino, cider, žestoka pića i koktele." } }
+ ]
+}
+</script>
+<!-- MENU:LD -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Menu",
+ "@id": "https://zrno-lovat.vercel.app/#cenovnik",
+ "name": "Cenovnik Zrno kafe",
+ "url": "https://zrno-lovat.vercel.app/#meni",
+ "inLanguage": "sr-Latn",
+ "hasMenuSection": [
+  {
+   "@type": "MenuSection",
+   "name": "Kafa",
+   "hasMenuSection": [
+    {
+     "@type": "MenuSection",
+     "name": "Kafa",
+     "hasMenuItem": [
+      {
+       "@type": "MenuItem",
+       "name": "Domaća kafa",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "110",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Espresso / special",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "125",
+         "priceCurrency": "RSD"
+        },
+        {
+         "@type": "Offer",
+         "price": "155",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Dupli espresso",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "200",
+         "priceCurrency": "RSD"
+        },
+        {
+         "@type": "Offer",
+         "price": "240",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Macchiato",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "135",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Espresso sa mlekom",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "140",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Cappuccino",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "155",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Coffee latte",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "170",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Nescafe",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "170",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Molinari decafe",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "155",
+         "priceCurrency": "RSD"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "MenuSection",
+     "name": "Dodaci uz kafu",
+     "hasMenuItem": [
+      {
+       "@type": "MenuItem",
+       "name": "Mleko",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "20",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Sojino mleko",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "25",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Šlag",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "35",
+         "priceCurrency": "RSD"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "MenuSection",
+   "name": "Specijaliteti od kafe",
+   "hasMenuItem": [
+    {
+     "@type": "MenuItem",
+     "name": "Irish coffee",
+     "description": "žuti šećer, Jameson, espresso, slatka pavlaka, muskatni orah",
+     "offers": [
+      {
+       "@type": "Offer",
+       "price": "290",
+       "priceCurrency": "RSD"
+      }
+     ]
+    },
+    {
+     "@type": "MenuItem",
+     "name": "Mocha",
+     "description": "espresso, topla čokolada, mleko, šlag",
+     "offers": [
+      {
+       "@type": "Offer",
+       "price": "350",
+       "priceCurrency": "RSD"
+      }
+     ]
+    },
+    {
+     "@type": "MenuItem",
+     "name": "Ice coffee",
+     "description": "espresso, led, mleko, sladoled od vanile, šlag",
+     "offers": [
+      {
+       "@type": "Offer",
+       "price": "275",
+       "priceCurrency": "RSD"
+      }
+     ]
+    },
+    {
+     "@type": "MenuItem",
+     "name": "Nutella coffee",
+     "description": "espresso, nutela, mleko, nesquick",
+     "offers": [
+      {
+       "@type": "Offer",
+       "price": "295",
+       "priceCurrency": "RSD"
+      }
+     ]
+    },
+    {
+     "@type": "MenuItem",
+     "name": "Caramel ice",
+     "description": "karamela, espresso, mleko",
+     "offers": [
+      {
+       "@type": "Offer",
+       "price": "255",
+       "priceCurrency": "RSD"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "MenuSection",
+   "name": "Topli napici",
+   "hasMenuItem": [
+    {
+     "@type": "MenuItem",
+     "name": "Čajevi",
+     "description": "selekcija čajeva",
+     "offers": [
+      {
+       "@type": "Offer",
+       "price": "165",
+       "priceCurrency": "RSD"
+      }
+     ]
+    },
+    {
+     "@type": "MenuItem",
+     "name": "Topla čokolada",
+     "description": "crna i bela",
+     "offers": [
+      {
+       "@type": "Offer",
+       "price": "180",
+       "priceCurrency": "RSD"
+      }
+     ]
+    },
+    {
+     "@type": "MenuItem",
+     "name": "Nesquick",
+     "offers": [
+      {
+       "@type": "Offer",
+       "price": "160",
+       "priceCurrency": "RSD"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "MenuSection",
+   "name": "Hladni napici",
+   "hasMenuSection": [
+    {
+     "@type": "MenuSection",
+     "name": "Sveže ceđeni sokovi",
+     "hasMenuItem": [
+      {
+       "@type": "MenuItem",
+       "name": "Pomorandža",
+       "description": "0,3 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "230",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Limunada",
+       "description": "0,3 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "200",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Limunana",
+       "description": "0,3 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "210",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Grejp",
+       "description": "0,3 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "235",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Vitamin mix",
+       "description": "0,3 l, limun, pomorandža, grejp",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "265",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Malina",
+       "description": "0,2 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "290",
+         "priceCurrency": "RSD"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "MenuSection",
+     "name": "Šejkovi",
+     "hasMenuItem": [
+      {
+       "@type": "MenuItem",
+       "name": "Plazma",
+       "description": "0,3 l, mleko, slatka pavlaka, plazma, šlag",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "275",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Plazma-banana",
+       "description": "0,3 l, mleko, slatka pavlaka, plazma, banana, šlag",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "285",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Oreo",
+       "description": "0,3 l, mleko, sladoled vanila, oreo, čokolada ili nesquick",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "295",
+         "priceCurrency": "RSD"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "MenuSection",
+     "name": "Smuti",
+     "hasMenuItem": [
+      {
+       "@type": "MenuItem",
+       "name": "Spicy peachy",
+       "description": "0,3 l, breskva, đumbir, pomorandža, med",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "305",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Pinky",
+       "description": "0,3 l, malina, ananas, med, soda",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "305",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Blueberry",
+       "description": "0,3 l, borovnica, sladoled vanila, banana, jabuka",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "305",
+         "priceCurrency": "RSD"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "MenuSection",
+     "name": "Domaći ledeni čajevi",
+     "hasMenuItem": [
+      {
+       "@type": "MenuItem",
+       "name": "Passion fruit",
+       "description": "0,3 l, sirup od čaja, ceđeni limun, pire od marakuje",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "245",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Strawberry",
+       "description": "0,3 l, sirup od čaja, ceđeni limun, pire od jagode",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "245",
+         "priceCurrency": "RSD"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "MenuSection",
+   "name": "Sokovi i voda",
+   "hasMenuSection": [
+    {
+     "@type": "MenuSection",
+     "name": "Bezalkoholna pića",
+     "hasMenuItem": [
+      {
+       "@type": "MenuItem",
+       "name": "Cockta",
+       "description": "0,25 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "175",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Coca Cola / Coca Cola Zero",
+       "description": "0,25 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "170",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Schweppes",
+       "description": "0,25 l, tonic, bitter lemon",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "170",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Fanta orange",
+       "description": "0,25 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "170",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Sprite",
+       "description": "0,25 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "170",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Negazirani sokovi",
+       "description": "0,2 l, jabuka, jagoda, breskva, pomorandža, borovnica",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "180",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Ice tea",
+       "description": "0,2 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "180",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Orangina",
+       "description": "0,25 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "190",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Red Bull",
+       "description": "0,25 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "310",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Cedevita",
+       "description": "0,3 l, pomorandža, limun",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "155",
+         "priceCurrency": "RSD"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "MenuSection",
+     "name": "Mineralne vode",
+     "hasMenuItem": [
+      {
+       "@type": "MenuItem",
+       "name": "Rosa negazirana",
+       "description": "0,33 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "135",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Römerquelle gazirana",
+       "description": "0,33 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "145",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Römerquelle limunska trava",
+       "description": "0,33 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "150",
+         "priceCurrency": "RSD"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "MenuSection",
+   "name": "Pivo, vino i cider",
+   "hasMenuSection": [
+    {
+     "@type": "MenuSection",
+     "name": "Piva",
+     "hasMenuItem": [
+      {
+       "@type": "MenuItem",
+       "name": "Točeno Bavaria",
+       "description": "0,25 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "150",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Točeno Bavaria",
+       "description": "0,5 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "210",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Stella Artois",
+       "description": "0,33 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "295",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Hoegaarden",
+       "description": "0,33 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "295",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Corona Extra",
+       "description": "0,35 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "320",
+         "priceCurrency": "RSD"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "MenuSection",
+     "name": "Vina",
+     "hasMenuItem": [
+      {
+       "@type": "MenuItem",
+       "name": "Aleksić Bonaca",
+       "description": "0,15 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "345",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Aleksić Barbara",
+       "description": "0,15 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "325",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Aleksić Kardaš",
+       "description": "0,15 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "355",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Prosecco",
+       "description": "0,15 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "315",
+         "priceCurrency": "RSD"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "MenuSection",
+     "name": "Cider",
+     "hasMenuItem": [
+      {
+       "@type": "MenuItem",
+       "name": "Somersby",
+       "description": "0,33 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "260",
+         "priceCurrency": "RSD"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "MenuSection",
+   "name": "Žestoka pića",
+   "hasMenuSection": [
+    {
+     "@type": "MenuSection",
+     "name": "Viski",
+     "hasMenuItem": [
+      {
+       "@type": "MenuItem",
+       "name": "Jack Daniel's",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "305",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Jameson",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "265",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Chivas 12",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "315",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Gentleman Jack",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "415",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Jack Daniel's Single Barrel",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "470",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Johnnie Walker Black Label",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "420",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Johnnie Walker Double Black",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "455",
+         "priceCurrency": "RSD"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "MenuSection",
+     "name": "Alkoholna pića",
+     "hasMenuItem": [
+      {
+       "@type": "MenuItem",
+       "name": "Martell V.S.O.P.",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "320",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Vodka Absolut",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "235",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Gin Beefeater",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "235",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Tekila Olmeca Blanco",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "240",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Rum Havana Club 3",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "235",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Jägermeister",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "210",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Campari",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "210",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Baileys",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "220",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Martini Bianco",
+       "description": "0,03 l",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "205",
+         "priceCurrency": "RSD"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "MenuSection",
+     "name": "Rakije",
+     "hasMenuItem": [
+      {
+       "@type": "MenuItem",
+       "name": "Šljiva",
+       "description": "0,03 l, Monogram",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "210",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Kajsija",
+       "description": "0,03 l, Monogram",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "240",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Dunja",
+       "description": "0,03 l, Monogram",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "240",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Medovača",
+       "description": "0,03 l, Monogram",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "220",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Viljamovka",
+       "description": "0,03 l, Monogram",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "230",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Rakija od vina, Muskat Ottonel",
+       "description": "0,03 l, Volos Natura",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "220",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Rakija od jabuke",
+       "description": "0,03 l, Volos Natura",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "220",
+         "priceCurrency": "RSD"
+        }
+       ]
+      },
+      {
+       "@type": "MenuItem",
+       "name": "Rakija od kajsije",
+       "description": "0,03 l, Volos Natura",
+       "offers": [
+        {
+         "@type": "Offer",
+         "price": "220",
+         "priceCurrency": "RSD"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "MenuSection",
+   "name": "Kokteli",
+   "hasMenuItem": [
+    {
+     "@type": "MenuItem",
+     "name": "Hugo spritz",
+     "offers": [
+      {
+       "@type": "Offer",
+       "price": "405",
+       "priceCurrency": "RSD"
+      }
+     ]
+    },
+    {
+     "@type": "MenuItem",
+     "name": "Aperol spritz",
+     "offers": [
+      {
+       "@type": "Offer",
+       "price": "405",
+       "priceCurrency": "RSD"
+      }
+     ]
+    },
+    {
+     "@type": "MenuItem",
+     "name": "Negroni",
+     "offers": [
+      {
+       "@type": "Offer",
+       "price": "420",
+       "priceCurrency": "RSD"
+      }
+     ]
+    },
+    {
+     "@type": "MenuItem",
+     "name": "Cosmopolitan",
+     "offers": [
+      {
+       "@type": "Offer",
+       "price": "410",
+       "priceCurrency": "RSD"
+      }
+     ]
+    },
+    {
+     "@type": "MenuItem",
+     "name": "Mojito",
+     "offers": [
+      {
+       "@type": "Offer",
+       "price": "450",
+       "priceCurrency": "RSD"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /MENU:LD -->
 <link rel="icon" href="img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -230,12 +1417,621 @@
         <svg class="menu__swoosh" viewBox="0 0 300 20" aria-hidden="true"><path d="M5 15C80 2 220 2 295 15"/></svg>
       </header>
 
-      <!-- Tabs and cards are built by menu.js from the price list in that file. -->
+      <!-- Tabs and cards come from the price list in menu.js. The copy between the
+           MENU markers is written by `node tools/render-menu.mjs` for search engines;
+           menu.js rebuilds it in the browser. Don't edit it by hand. -->
       <div class="menu__bar" id="menuBar">
-        <div class="menu__tabs" id="menuTabs" role="tablist" aria-label="Kategorije menija"></div>
+        <div class="menu__tabs" id="menuTabs" role="tablist" aria-label="Kategorije menija"><!-- MENU:TABS --><button class="mtab is-active" type="button" role="tab" id="tab-kafa" aria-controls="panel-kafa" aria-selected="true" tabindex="0"><svg class="micon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h12v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H15.4"/><path d="M3 21h16"/><path d="M8 3c-.8 1 .8 2 0 3M11.5 3c-.8 1 .8 2 0 3"/></svg><span>Kafa</span></button><button class="mtab" type="button" role="tab" id="tab-specijaliteti" aria-controls="panel-specijaliteti" aria-selected="false" tabindex="-1"><svg class="micon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h11v2a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 13h1.3a2.2 2.2 0 0 1 0 4.4H15"/><path d="M5.6 12a3 3 0 0 1 2.1-3.6 3 3 0 0 1 5.3-.9 3 3 0 0 1 2.6 4.5"/><path d="M4 21.5h14"/></svg><span>Specijaliteti od kafe</span></button><button class="mtab" type="button" role="tab" id="tab-topli" aria-controls="panel-topli" aria-selected="false" tabindex="-1"><svg class="micon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h11v8a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M10 3.5v7.5"/><rect x="8.5" y="11" width="3" height="3.4" rx=".5"/></svg><span>Topli napici</span></button><button class="mtab" type="button" role="tab" id="tab-hladni" aria-controls="panel-hladni" aria-selected="false" tabindex="-1"><svg class="micon " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1.5 13.1a1 1 0 0 1-1 .9h-7a1 1 0 0 1-1-.9z"/><path d="M13 7l2-4h3"/><path d="M6.6 12h10.8"/></svg><span>Hladni napici</span></button><button class="mtab" type="button" role="tab" id="tab-sokovi" aria-controls="panel-sokovi" aria-selected="false" tabindex="-1"><svg class="micon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3 3.8 6 7.2 6 10.5a6 6 0 0 1-12 0c0-3.3 3-6.7 6-10.5z"/><path d="M9 14.5a3 3 0 0 0 2.5 2.8"/></svg><span>Sokovi i voda</span></button><button class="mtab" type="button" role="tab" id="tab-pivo-vino" aria-controls="panel-pivo-vino" aria-selected="false" tabindex="-1"><svg class="micon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h10v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/><path d="M15 10h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-2"/><path d="M4.6 8.2A2.5 2.5 0 0 1 7.5 5a2.7 2.7 0 0 1 4.6.3A2.4 2.4 0 0 1 15.4 8"/><path d="M8.5 12v5.5M11.5 12v5.5"/></svg><span>Pivo, vino i cider</span></button><button class="mtab" type="button" role="tab" id="tab-zestoka" aria-controls="panel-zestoka" aria-selected="false" tabindex="-1"><svg class="micon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14l-1.6 13.2a2 2 0 0 1-2 1.8H8.6a2 2 0 0 1-2-1.8z"/><path d="M6.1 11h11.8"/></svg><span>Žestoka pića</span></button><button class="mtab" type="button" role="tab" id="tab-kokteli" aria-controls="panel-kokteli" aria-selected="false" tabindex="-1"><svg class="micon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16l-8 8.5z"/><path d="M12 12.5V20M8 20.5h8"/><path d="M15.5 4l3-2.5"/></svg><span>Kokteli</span></button><!-- /MENU:TABS --></div>
       </div>
-      <div id="menuPanels"></div>
-      <noscript><p class="menu__note">Za prikaz cenovnika uključi JavaScript.</p></noscript>
+      <div id="menuPanels"><!-- MENU:PANELS --><section class="mpanel" role="tabpanel" id="panel-kafa" aria-labelledby="tab-kafa" tabindex="-1">
+      <div class="mpanel__head"><h3 class="mpanel__title">Kafa</h3><span class="mpanel__line"></span><svg class="micon mpanel__deco" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="9" cy="14" rx="3.6" ry="5" transform="rotate(-35 9 14)"/><path d="M6.6 10.6c2 1.8.7 4.8 4.4 6.6"/><ellipse cx="17" cy="11" rx="3" ry="4.2" transform="rotate(25 17 11)"/><path d="M15.6 7.5c1.6 1.5.2 4 2.6 6.8"/><path d="M13 2.5c-.8 1 .8 2 0 3"/></svg></div>
+      <div class="mgrid"><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/domaca-kafa.webp" alt="Domaća kafa" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Domaća kafa</h4><span class="mcard__price">110 <small>din</small></span></div>
+        
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/espresso-special.webp" alt="Espresso / special" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Espresso / special</h4><span class="mcard__price">125 / 155 <small>din</small></span></div>
+        
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/dupli-espresso.webp" alt="Dupli espresso" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Dupli espresso</h4><span class="mcard__price">200 / 240 <small>din</small></span></div>
+        
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/macchiato.webp" alt="Macchiato" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Macchiato</h4><span class="mcard__price">135 <small>din</small></span></div>
+        
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/espresso-sa-mlekom.webp" alt="Espresso sa mlekom" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Espresso sa mlekom</h4><span class="mcard__price">140 <small>din</small></span></div>
+        
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/cappuccino.webp" alt="Cappuccino" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Cappuccino</h4><span class="mcard__price">155 <small>din</small></span></div>
+        
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/coffee-latte.webp" alt="Coffee latte" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Coffee latte</h4><span class="mcard__price">170 <small>din</small></span></div>
+        
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/nescafe.webp" alt="Nescafe" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Nescafe</h4><span class="mcard__price">170 <small>din</small></span></div>
+        
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/molinari-decafe.webp" alt="Molinari decafe" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Molinari decafe</h4><span class="mcard__price">155 <small>din</small></span></div>
+        
+        
+      </div>
+    </article></div><div class="maddons">
+      <p class="maddons__title"><svg class="micon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>Dodaci uz kafu</p>
+      <ul class="maddons__list"><li><img class="maddons__img" src="img/meni/mleko.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><b>Mleko</b>20 din</span></li><li><img class="maddons__img" src="img/meni/sojino-mleko.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><b>Sojino mleko</b>25 din</span></li><li><img class="maddons__img" src="img/meni/slag.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><b>Šlag</b>35 din</span></li></ul>
+    </div>
+    </section><section class="mpanel" role="tabpanel" id="panel-specijaliteti" aria-labelledby="tab-specijaliteti" tabindex="-1" hidden>
+      <div class="mpanel__head"><h3 class="mpanel__title">Specijaliteti od kafe</h3><span class="mpanel__line"></span><svg class="micon mpanel__deco" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="9" cy="14" rx="3.6" ry="5" transform="rotate(-35 9 14)"/><path d="M6.6 10.6c2 1.8.7 4.8 4.4 6.6"/><ellipse cx="17" cy="11" rx="3" ry="4.2" transform="rotate(25 17 11)"/><path d="M15.6 7.5c1.6 1.5.2 4 2.6 6.8"/><path d="M13 2.5c-.8 1 .8 2 0 3"/></svg></div>
+      <div class="mgrid"><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/irish-coffee.webp" alt="Irish coffee" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Irish coffee</h4><span class="mcard__price">290 <small>din</small></span></div>
+        
+        <p class="mcard__desc">žuti šećer, Jameson, espresso, slatka pavlaka, muskatni orah</p>
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/mocha.webp" alt="Mocha" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Mocha</h4><span class="mcard__price">350 <small>din</small></span></div>
+        
+        <p class="mcard__desc">espresso, topla čokolada, mleko, šlag</p>
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/ice-coffee.webp" alt="Ice coffee" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Ice coffee</h4><span class="mcard__price">275 <small>din</small></span></div>
+        
+        <p class="mcard__desc">espresso, led, mleko, sladoled od vanile, šlag</p>
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/nutella-coffee.webp" alt="Nutella coffee" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Nutella coffee</h4><span class="mcard__price">295 <small>din</small></span></div>
+        
+        <p class="mcard__desc">espresso, nutela, mleko, nesquick</p>
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/caramel-ice.webp" alt="Caramel ice" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Caramel ice</h4><span class="mcard__price">255 <small>din</small></span></div>
+        
+        <p class="mcard__desc">karamela, espresso, mleko</p>
+      </div>
+    </article></div>
+    </section><section class="mpanel" role="tabpanel" id="panel-topli" aria-labelledby="tab-topli" tabindex="-1" hidden>
+      <div class="mpanel__head"><h3 class="mpanel__title">Topli napici</h3><span class="mpanel__line"></span><svg class="micon mpanel__deco" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="9" cy="14" rx="3.6" ry="5" transform="rotate(-35 9 14)"/><path d="M6.6 10.6c2 1.8.7 4.8 4.4 6.6"/><ellipse cx="17" cy="11" rx="3" ry="4.2" transform="rotate(25 17 11)"/><path d="M15.6 7.5c1.6 1.5.2 4 2.6 6.8"/><path d="M13 2.5c-.8 1 .8 2 0 3"/></svg></div>
+      <div class="mgrid"><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/cajevi.webp" alt="Čajevi" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Čajevi</h4><span class="mcard__price">165 <small>din</small></span></div>
+        
+        <p class="mcard__desc">selekcija čajeva</p>
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/topla-cokolada.webp" alt="Topla čokolada" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Topla čokolada</h4><span class="mcard__price">180 <small>din</small></span></div>
+        
+        <p class="mcard__desc">crna i bela</p>
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/nesquick.webp" alt="Nesquick" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Nesquick</h4><span class="mcard__price">160 <small>din</small></span></div>
+        
+        
+      </div>
+    </article></div>
+    </section><section class="mpanel" role="tabpanel" id="panel-hladni" aria-labelledby="tab-hladni" tabindex="-1" hidden>
+      <div class="mpanel__head"><h3 class="mpanel__title">Hladni napici</h3><span class="mpanel__line"></span><svg class="micon mpanel__deco" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="9" cy="14" rx="3.6" ry="5" transform="rotate(-35 9 14)"/><path d="M6.6 10.6c2 1.8.7 4.8 4.4 6.6"/><ellipse cx="17" cy="11" rx="3" ry="4.2" transform="rotate(25 17 11)"/><path d="M15.6 7.5c1.6 1.5.2 4 2.6 6.8"/><path d="M13 2.5c-.8 1 .8 2 0 3"/></svg></div>
+      <h4 class="mgroup">Sveže ceđeni sokovi</h4><div class="mgrid"><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/pomorandza.webp" alt="Pomorandža" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Pomorandža</h4><span class="mcard__price">230 <small>din</small></span></div>
+        <p class="mcard__size">0,3 l</p>
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/limunada.webp" alt="Limunada" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Limunada</h4><span class="mcard__price">200 <small>din</small></span></div>
+        <p class="mcard__size">0,3 l</p>
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/limunana.webp" alt="Limunana" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Limunana</h4><span class="mcard__price">210 <small>din</small></span></div>
+        <p class="mcard__size">0,3 l</p>
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/grejp.webp" alt="Grejp" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Grejp</h4><span class="mcard__price">235 <small>din</small></span></div>
+        <p class="mcard__size">0,3 l</p>
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/vitamin-mix.webp" alt="Vitamin mix" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Vitamin mix</h4><span class="mcard__price">265 <small>din</small></span></div>
+        <p class="mcard__size">0,3 l</p>
+        <p class="mcard__desc">limun, pomorandža, grejp</p>
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/malina.webp" alt="Malina" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Malina</h4><span class="mcard__price">290 <small>din</small></span></div>
+        <p class="mcard__size">0,2 l</p>
+        
+      </div>
+    </article></div><h4 class="mgroup">Šejkovi</h4><div class="mgrid"><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/plazma.webp" alt="Plazma" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Plazma</h4><span class="mcard__price">275 <small>din</small></span></div>
+        <p class="mcard__size">0,3 l</p>
+        <p class="mcard__desc">mleko, slatka pavlaka, plazma, šlag</p>
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/plazma-banana.webp" alt="Plazma-banana" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Plazma-banana</h4><span class="mcard__price">285 <small>din</small></span></div>
+        <p class="mcard__size">0,3 l</p>
+        <p class="mcard__desc">mleko, slatka pavlaka, plazma, banana, šlag</p>
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/oreo.webp" alt="Oreo" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Oreo</h4><span class="mcard__price">295 <small>din</small></span></div>
+        <p class="mcard__size">0,3 l</p>
+        <p class="mcard__desc">mleko, sladoled vanila, oreo, čokolada ili nesquick</p>
+      </div>
+    </article></div><h4 class="mgroup">Smuti</h4><div class="mgrid"><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/spicy-peachy.webp" alt="Spicy peachy" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Spicy peachy</h4><span class="mcard__price">305 <small>din</small></span></div>
+        <p class="mcard__size">0,3 l</p>
+        <p class="mcard__desc">breskva, đumbir, pomorandža, med</p>
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/pinky.webp" alt="Pinky" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Pinky</h4><span class="mcard__price">305 <small>din</small></span></div>
+        <p class="mcard__size">0,3 l</p>
+        <p class="mcard__desc">malina, ananas, med, soda</p>
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/blueberry.webp" alt="Blueberry" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Blueberry</h4><span class="mcard__price">305 <small>din</small></span></div>
+        <p class="mcard__size">0,3 l</p>
+        <p class="mcard__desc">borovnica, sladoled vanila, banana, jabuka</p>
+      </div>
+    </article></div><h4 class="mgroup">Domaći ledeni čajevi</h4><div class="mgrid"><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/passion-fruit.webp" alt="Passion fruit" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Passion fruit</h4><span class="mcard__price">245 <small>din</small></span></div>
+        <p class="mcard__size">0,3 l</p>
+        <p class="mcard__desc">sirup od čaja, ceđeni limun, pire od marakuje</p>
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/strawberry.webp" alt="Strawberry" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Strawberry</h4><span class="mcard__price">245 <small>din</small></span></div>
+        <p class="mcard__size">0,3 l</p>
+        <p class="mcard__desc">sirup od čaja, ceđeni limun, pire od jagode</p>
+      </div>
+    </article></div>
+    </section><section class="mpanel" role="tabpanel" id="panel-sokovi" aria-labelledby="tab-sokovi" tabindex="-1" hidden>
+      <div class="mpanel__head"><h3 class="mpanel__title">Sokovi i voda</h3><span class="mpanel__line"></span><svg class="micon mpanel__deco" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="9" cy="14" rx="3.6" ry="5" transform="rotate(-35 9 14)"/><path d="M6.6 10.6c2 1.8.7 4.8 4.4 6.6"/><ellipse cx="17" cy="11" rx="3" ry="4.2" transform="rotate(25 17 11)"/><path d="M15.6 7.5c1.6 1.5.2 4 2.6 6.8"/><path d="M13 2.5c-.8 1 .8 2 0 3"/></svg></div>
+      <h4 class="mgroup">Bezalkoholna pića</h4><div class="mgrid"><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/cockta.webp" alt="Cockta" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Cockta</h4><span class="mcard__price">175 <small>din</small></span></div>
+        <p class="mcard__size">0,25 l</p>
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/coca-cola-coca-cola-zero.webp" alt="Coca Cola / Coca Cola Zero" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Coca Cola / Coca Cola Zero</h4><span class="mcard__price">170 <small>din</small></span></div>
+        <p class="mcard__size">0,25 l</p>
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/schweppes.webp" alt="Schweppes" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Schweppes</h4><span class="mcard__price">170 <small>din</small></span></div>
+        <p class="mcard__size">0,25 l</p>
+        <p class="mcard__desc">tonic, bitter lemon</p>
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/fanta-orange.webp" alt="Fanta orange" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Fanta orange</h4><span class="mcard__price">170 <small>din</small></span></div>
+        <p class="mcard__size">0,25 l</p>
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/sprite.webp" alt="Sprite" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Sprite</h4><span class="mcard__price">170 <small>din</small></span></div>
+        <p class="mcard__size">0,25 l</p>
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/negazirani-sokovi.webp" alt="Negazirani sokovi" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Negazirani sokovi</h4><span class="mcard__price">180 <small>din</small></span></div>
+        <p class="mcard__size">0,2 l</p>
+        <p class="mcard__desc">jabuka, jagoda, breskva, pomorandža, borovnica</p>
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/ice-tea.webp" alt="Ice tea" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Ice tea</h4><span class="mcard__price">180 <small>din</small></span></div>
+        <p class="mcard__size">0,2 l</p>
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/orangina.webp" alt="Orangina" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Orangina</h4><span class="mcard__price">190 <small>din</small></span></div>
+        <p class="mcard__size">0,25 l</p>
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/red-bull.webp" alt="Red Bull" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Red Bull</h4><span class="mcard__price">310 <small>din</small></span></div>
+        <p class="mcard__size">0,25 l</p>
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/cedevita.webp" alt="Cedevita" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Cedevita</h4><span class="mcard__price">155 <small>din</small></span></div>
+        <p class="mcard__size">0,3 l</p>
+        <p class="mcard__desc">pomorandža, limun</p>
+      </div>
+    </article></div><h4 class="mgroup">Mineralne vode</h4><div class="mgrid"><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/rosa-negazirana.webp" alt="Rosa negazirana" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Rosa negazirana</h4><span class="mcard__price">135 <small>din</small></span></div>
+        <p class="mcard__size">0,33 l</p>
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/romerquelle-gazirana.webp" alt="Römerquelle gazirana" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Römerquelle gazirana</h4><span class="mcard__price">145 <small>din</small></span></div>
+        <p class="mcard__size">0,33 l</p>
+        
+      </div>
+    </article><article class="mcard">
+      <div class="mcard__media"><img src="img/meni/romerquelle-limunska-trava.webp" alt="Römerquelle limunska trava" loading="lazy" decoding="async"></div>
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Römerquelle limunska trava</h4><span class="mcard__price">150 <small>din</small></span></div>
+        <p class="mcard__size">0,33 l</p>
+        
+      </div>
+    </article></div>
+    </section><section class="mpanel" role="tabpanel" id="panel-pivo-vino" aria-labelledby="tab-pivo-vino" tabindex="-1" hidden>
+      <div class="mpanel__head"><h3 class="mpanel__title">Pivo, vino i cider</h3><span class="mpanel__line"></span><svg class="micon mpanel__deco" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="9" cy="14" rx="3.6" ry="5" transform="rotate(-35 9 14)"/><path d="M6.6 10.6c2 1.8.7 4.8 4.4 6.6"/><ellipse cx="17" cy="11" rx="3" ry="4.2" transform="rotate(25 17 11)"/><path d="M15.6 7.5c1.6 1.5.2 4 2.6 6.8"/><path d="M13 2.5c-.8 1 .8 2 0 3"/></svg></div>
+      <h4 class="mgroup">Piva</h4><div class="mgrid mgrid--text"><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Točeno Bavaria</h4><span class="mcard__price">150 <small>din</small></span></div>
+        <p class="mcard__size">0,25 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Točeno Bavaria</h4><span class="mcard__price">210 <small>din</small></span></div>
+        <p class="mcard__size">0,5 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Stella Artois</h4><span class="mcard__price">295 <small>din</small></span></div>
+        <p class="mcard__size">0,33 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Hoegaarden</h4><span class="mcard__price">295 <small>din</small></span></div>
+        <p class="mcard__size">0,33 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Corona Extra</h4><span class="mcard__price">320 <small>din</small></span></div>
+        <p class="mcard__size">0,35 l</p>
+        
+      </div>
+    </article></div><h4 class="mgroup">Vina</h4><div class="mgrid mgrid--text"><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Aleksić Bonaca</h4><span class="mcard__price">345 <small>din</small></span></div>
+        <p class="mcard__size">0,15 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Aleksić Barbara</h4><span class="mcard__price">325 <small>din</small></span></div>
+        <p class="mcard__size">0,15 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Aleksić Kardaš</h4><span class="mcard__price">355 <small>din</small></span></div>
+        <p class="mcard__size">0,15 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Prosecco</h4><span class="mcard__price">315 <small>din</small></span></div>
+        <p class="mcard__size">0,15 l</p>
+        
+      </div>
+    </article></div><h4 class="mgroup">Cider</h4><div class="mgrid mgrid--text"><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Somersby</h4><span class="mcard__price">260 <small>din</small></span></div>
+        <p class="mcard__size">0,33 l</p>
+        
+      </div>
+    </article></div>
+    </section><section class="mpanel" role="tabpanel" id="panel-zestoka" aria-labelledby="tab-zestoka" tabindex="-1" hidden>
+      <div class="mpanel__head"><h3 class="mpanel__title">Žestoka pića</h3><span class="mpanel__line"></span><svg class="micon mpanel__deco" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="9" cy="14" rx="3.6" ry="5" transform="rotate(-35 9 14)"/><path d="M6.6 10.6c2 1.8.7 4.8 4.4 6.6"/><ellipse cx="17" cy="11" rx="3" ry="4.2" transform="rotate(25 17 11)"/><path d="M15.6 7.5c1.6 1.5.2 4 2.6 6.8"/><path d="M13 2.5c-.8 1 .8 2 0 3"/></svg></div>
+      <h4 class="mgroup">Viski</h4><div class="mgrid mgrid--text"><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Jack Daniel's</h4><span class="mcard__price">305 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Jameson</h4><span class="mcard__price">265 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Chivas 12</h4><span class="mcard__price">315 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Gentleman Jack</h4><span class="mcard__price">415 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Jack Daniel's Single Barrel</h4><span class="mcard__price">470 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Johnnie Walker Black Label</h4><span class="mcard__price">420 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Johnnie Walker Double Black</h4><span class="mcard__price">455 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article></div><h4 class="mgroup">Alkoholna pića</h4><div class="mgrid mgrid--text"><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Martell V.S.O.P.</h4><span class="mcard__price">320 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Vodka Absolut</h4><span class="mcard__price">235 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Gin Beefeater</h4><span class="mcard__price">235 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Tekila Olmeca Blanco</h4><span class="mcard__price">240 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Rum Havana Club 3</h4><span class="mcard__price">235 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Jägermeister</h4><span class="mcard__price">210 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Campari</h4><span class="mcard__price">210 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Baileys</h4><span class="mcard__price">220 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Martini Bianco</h4><span class="mcard__price">205 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        
+      </div>
+    </article></div><h4 class="mgroup">Rakije</h4><div class="mgrid mgrid--text"><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Šljiva</h4><span class="mcard__price">210 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        <p class="mcard__desc">Monogram</p>
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Kajsija</h4><span class="mcard__price">240 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        <p class="mcard__desc">Monogram</p>
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Dunja</h4><span class="mcard__price">240 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        <p class="mcard__desc">Monogram</p>
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Medovača</h4><span class="mcard__price">220 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        <p class="mcard__desc">Monogram</p>
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Viljamovka</h4><span class="mcard__price">230 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        <p class="mcard__desc">Monogram</p>
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Rakija od vina, Muskat Ottonel</h4><span class="mcard__price">220 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        <p class="mcard__desc">Volos Natura</p>
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Rakija od jabuke</h4><span class="mcard__price">220 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        <p class="mcard__desc">Volos Natura</p>
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Rakija od kajsije</h4><span class="mcard__price">220 <small>din</small></span></div>
+        <p class="mcard__size">0,03 l</p>
+        <p class="mcard__desc">Volos Natura</p>
+      </div>
+    </article></div>
+    </section><section class="mpanel" role="tabpanel" id="panel-kokteli" aria-labelledby="tab-kokteli" tabindex="-1" hidden>
+      <div class="mpanel__head"><h3 class="mpanel__title">Kokteli</h3><span class="mpanel__line"></span><svg class="micon mpanel__deco" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="9" cy="14" rx="3.6" ry="5" transform="rotate(-35 9 14)"/><path d="M6.6 10.6c2 1.8.7 4.8 4.4 6.6"/><ellipse cx="17" cy="11" rx="3" ry="4.2" transform="rotate(25 17 11)"/><path d="M15.6 7.5c1.6 1.5.2 4 2.6 6.8"/><path d="M13 2.5c-.8 1 .8 2 0 3"/></svg></div>
+      <div class="mgrid mgrid--text"><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Hugo spritz</h4><span class="mcard__price">405 <small>din</small></span></div>
+        
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Aperol spritz</h4><span class="mcard__price">405 <small>din</small></span></div>
+        
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Negroni</h4><span class="mcard__price">420 <small>din</small></span></div>
+        
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Cosmopolitan</h4><span class="mcard__price">410 <small>din</small></span></div>
+        
+        
+      </div>
+    </article><article class="mcard mcard--text">
+      
+      <div class="mcard__body">
+        <div class="mcard__head"><h4 class="mcard__name">Mojito</h4><span class="mcard__price">450 <small>din</small></span></div>
+        
+        
+      </div>
+    </article></div>
+    </section><!-- /MENU:PANELS --></div>
       <p class="menu__note">Sve cene su u dinarima. Količine su u litrima.</p>
     </div>
   </section>
@@ -361,7 +2157,7 @@
             </a>
             <span class="places__addr">Titova 2, Železnik</span>
             <a class="btn btn--small places__call" href="tel:+381114234811"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.6A1.5 1.5 0 0 1 5 4z"/></svg>Pozovi 011 423 4811</a>
-            <a class="places__map" href="https://www.google.com/maps/search/?api=1&amp;query=Zrno%20kafe%20Titova%202%20%C5%BDeleznik%20Beograd" target="_blank" rel="noopener">Otvori mapu ↗</a>
+            <a class="places__map" href="https://www.google.com/maps/dir/?api=1&amp;destination=Zrno%20kafe%20Titova%202%20%C5%BDeleznik%20Beograd" target="_blank" rel="noopener">Kako do nas ↗</a>
             <span class="places__social"><a href="https://www.instagram.com/zrno__kafe/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@zrno.kafee" target="_blank" rel="noopener">TikTok</a></span>
           </li>
           <li>
@@ -370,7 +2166,7 @@
               <span class="stars" style="--fill: 94%" aria-hidden="true"></span><b>4,7</b><span class="places__rating-txt">480+ utisaka na Google-u ↗</span>
             </a>
             <span class="places__addr">Aleksandra Dubčeka 9a, Zemun (Retenzija)</span>
-            <a class="places__map" href="https://www.google.com/maps/search/?api=1&amp;query=Zrno%20kafe%202%20Aleksandra%20Dub%C4%8Deka%209a%20Zemun" target="_blank" rel="noopener">Otvori mapu ↗</a>
+            <a class="places__map" href="https://www.google.com/maps/dir/?api=1&amp;destination=Zrno%20kafe%202%20Aleksandra%20Dub%C4%8Deka%209a%20Zemun" target="_blank" rel="noopener">Kako do nas ↗</a>
             <span class="places__social"><a href="https://www.instagram.com/zrnokafefamily/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@zrnokafefamily" target="_blank" rel="noopener">TikTok</a></span>
           </li>
         </ul>
@@ -449,6 +2245,45 @@
       </div>
     </div>
   </section>
+
+  <!-- ===== FAQ ===== -->
+  <!-- Only answers already confirmed on this site. Waiting for the owner:
+       parking, ljubimci, plaćanje karticom, dečja stolica, Wi-Fi/utičnice/terasa.
+       When adding one, add it to the FAQPage data below too. -->
+  <section class="faq" id="pitanja">
+    <div class="wrap faq__wrap">
+      <div class="faq__head reveal">
+        <p class="eyebrow eyebrow--dark">Česta pitanja</p>
+        <h2 class="faq__title">Pre nego što <em>svratiš.</em></h2>
+      </div>
+      <div class="faq__list reveal">
+        <details class="faq__item">
+          <summary>Koje je radno vreme?</summary>
+          <p>Radimo svakog dana od 08:00 do ponoći, isto u oba lokala.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Gde se nalazite?</summary>
+          <p>Imamo dva lokala: Zrno kafe je u Titovoj 2 u Železniku, a Zrno kafe 2 u Aleksandra Dubčeka 9a u Zemunu (Retenzija). <a href="#posetite">Pogledaj mapu</a>.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Mogu li da rezervišem sto?</summary>
+          <p>Možeš. Popuni <a href="#rezervacija">formu za rezervaciju</a> ili pozovi lokal u Železniku na <a href="tel:+381114234811">011 423 4811</a>.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Imate li biljno mleko?</summary>
+          <p>Imamo sojino mleko, kao dodatak uz kafu za 25 din.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Imate li kafu bez kofeina?</summary>
+          <p>Imamo, Molinari decafe za 155 din.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Služite li alkoholna pića?</summary>
+          <p>Da: pivo, vino, cider, žestoka pića i koktele. Sve je u <a href="#meni" data-menu-cat="pivo-vino">meniju</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="footer">
@@ -469,8 +2304,8 @@
       <div class="footer__col">
         <h3 class="footer__title">Lokali</h3>
         <ul class="footer__list footer__places">
-          <li><b>Zrno kafe</b><span>Titova 2, Železnik</span><a class="footer__tel" href="tel:+381114234811">011 423 4811</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Zrno%20kafe%20Titova%202%20%C5%BDeleznik%20Beograd" target="_blank" rel="noopener">Otvori mapu ↗</a></li>
-          <li><b>Zrno kafe 2</b><span>Aleksandra Dubčeka 9a, Zemun (Retenzija)</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Zrno%20kafe%202%20Aleksandra%20Dub%C4%8Deka%209a%20Zemun" target="_blank" rel="noopener">Otvori mapu ↗</a></li>
+          <li><b>Zrno kafe</b><span>Titova 2, Železnik</span><a class="footer__tel" href="tel:+381114234811">011 423 4811</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Zrno%20kafe%20Titova%202%20%C5%BDeleznik%20Beograd" target="_blank" rel="noopener">Kako do nas ↗</a></li>
+          <li><b>Zrno kafe 2</b><span>Aleksandra Dubčeka 9a, Zemun (Retenzija)</span><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Zrno%20kafe%202%20Aleksandra%20Dub%C4%8Deka%209a%20Zemun" target="_blank" rel="noopener">Kako do nas ↗</a></li>
         </ul>
       </div>
 

@@ -640,6 +640,34 @@ em { font-style: italic; color: var(--orange); }
 .totop.is-shown { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
 .totop:hover, .totop:focus-visible { border-color: var(--orange); color: var(--mustard); }
 .totop:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+/* ---------- FAQ ---------- */
+.faq { background: var(--latte); color: var(--espresso); padding: clamp(4.5rem, 9vw, 6.5rem) 0; }
+.faq__wrap { width: min(820px, 100% - 2.5rem); }
+.faq__head { text-align: center; margin-bottom: 2.2rem; }
+.faq__title { font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: .95; }
+.faq__title em { color: var(--espresso); font-weight: 500; }
+.faq__list { display: grid; gap: .75rem; }
+.faq__item {
+  border: 2px solid var(--espresso); border-radius: 22px; background: var(--cream);
+  box-shadow: 4px 4px 0 var(--espresso); transition: box-shadow .3s var(--ease), transform .3s var(--ease);
+}
+.faq__item[open] { box-shadow: 4px 4px 0 var(--orange); }
+.faq__item summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 1.05rem 1.3rem; cursor: pointer; list-style: none;
+  font-family: var(--display); font-weight: 800; font-size: 1.15rem; line-height: 1.25;
+}
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary::after {
+  content: "+"; flex: none; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%;
+  background: var(--espresso); color: var(--cream); font-family: var(--body); font-size: 1.25rem; font-weight: 700;
+  transition: transform .3s var(--ease), background .3s;
+}
+.faq__item[open] summary::after { transform: rotate(45deg); background: var(--orange); color: var(--espresso); }
+.faq__item summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 20px; }
+.faq__item p { margin: 0; padding: 0 1.3rem 1.2rem; line-height: 1.6; font-weight: 500; }
+.faq__item a { color: inherit; font-weight: 800; text-decoration-color: var(--orange); text-underline-offset: 3px; }
+
 /* ---------- bottom tab bar (phones only) ---------- */
 .tabbar { display: none; }
 @media (max-width: 640px) {

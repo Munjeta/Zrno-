@@ -6,6 +6,8 @@
      img: fotografija, npr. "img/meni/espresso.webp" (nije obavezno)
    Kategorija sa photos: false prikazuje kartice bez fotografija.
    Posle izmene sačuvaj fajl; sajt sam napravi kartice.
+   Zatim pokreni:  node tools/render-menu.mjs
+   da se isti meni upiše i u index.html (za Google i AI pretragu).
    ===================================================================== */
 const MENU = [
   {
@@ -188,11 +190,9 @@ const MENU_ICONS = {
 };
 
 /* ---------- builds the tabs and cards (no need to edit below) ---------- */
-(() => {
-  const tabsEl = document.getElementById("menuTabs");
-  const panelsEl = document.getElementById("menuPanels");
-  const barEl = document.getElementById("menuBar");
-  if (!tabsEl || !panelsEl) return;
+// Pure markup builder: used in the browser and by tools/render-menu.mjs, which writes
+// the same menu into index.html so search engines and AI tools see it without JavaScript.
+function buildMenuHTML() {
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const icon = (id, cls = "") => `<svg class="micon ${cls}" viewBox="0 0 24 24" aria-hidden="true">${MENU_ICONS[id] || ""}</svg>`;
   const price = (p) => `<span class="mcard__price">${esc(p)} <small>din</small></span>`;
@@ -218,11 +218,11 @@ const MENU_ICONS = {
       <ul class="maddons__list">${g.items.map((it) => `<li>${it.img ? `<img class="maddons__img" src="${esc(it.img)}" alt="" width="48" height="48" loading="lazy" decoding="async">` : icon(it.icon)}<span><b>${esc(it.n)}</b>${esc(it.p)} din</span></li>`).join("")}</ul>
     </div>`;
 
-  tabsEl.innerHTML = MENU.map((c, i) =>
+  const tabs = MENU.map((c, i) =>
     `<button class="mtab${i ? "" : " is-active"}" type="button" role="tab" id="tab-${c.id}" aria-controls="panel-${c.id}" aria-selected="${!i}" tabindex="${i ? -1 : 0}">${icon(c.icon)}<span>${esc(c.label)}</span></button>`
   ).join("");
 
-  panelsEl.innerHTML = MENU.map((c, i) => {
+  const panels = MENU.map((c, i) => {
     const body = c.groups.map((g) => {
       if (g.kind === "addons") return addons(g);
       const sub = g.title !== c.label ? `<h4 class="mgroup">${esc(g.title)}</h4>` : "";
@@ -233,6 +233,20 @@ const MENU_ICONS = {
       ${body}
     </section>`;
   }).join("");
+
+  return { tabs, panels, esc, icon };
+}
+
+(() => {
+  if (typeof document === "undefined") return;
+  const tabsEl = document.getElementById("menuTabs");
+  const panelsEl = document.getElementById("menuPanels");
+  const barEl = document.getElementById("menuBar");
+  if (!tabsEl || !panelsEl) return;
+  // Always rebuilt from MENU, so the price list above is what guests see.
+  const { tabs: tabsHTML, panels: panelsHTML, esc, icon } = buildMenuHTML();
+  tabsEl.innerHTML = tabsHTML;
+  panelsEl.innerHTML = panelsHTML;
 
   const tabs = [...tabsEl.querySelectorAll(".mtab")];
 
