@@ -327,6 +327,25 @@ em { font-style: italic; color: var(--orange); }
 
 .mpanel.is-entering { animation: mfade .5s var(--ease) both; }
 @keyframes mfade { from { opacity: 0; transform: translateY(14px); } }
+/* location switch (Železnik / Zemun) */
+.menu__loc {
+  display: inline-flex; gap: .3rem; margin-top: 1.4rem; padding: .3rem;
+  border-radius: 999px; background: var(--m-card); border: 1px solid var(--m-line);
+  box-shadow: 0 2px 6px rgba(33, 22, 15, .05);
+}
+.menu__loc-btn {
+  display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; padding: .55rem 1.3rem;
+  border: 0; border-radius: 999px; background: transparent; color: var(--m-ink); cursor: pointer;
+  font: inherit; font-weight: 800; font-size: .95rem; letter-spacing: .02em;
+  transition: background .25s, color .25s;
+}
+.menu__loc-btn svg { width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+.menu__loc-btn:hover:not(.is-active) { background: var(--m-line); }
+.menu__loc-btn.is-active { background: var(--m-ink); color: var(--m-bg); }
+.menu__loc-btn.is-active svg { stroke: var(--orange); }
+.menu__loc-btn:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+#menuPanels.is-repriced [data-p] { animation: reprice .5s var(--ease); }
+@keyframes reprice { from { opacity: .2; } to { opacity: 1; } }
 .menu__note { text-align: center; margin: 2.5rem 0 0; color: var(--m-taupe); font-weight: 600; }
 
 @media (max-width: 1100px) { .mgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

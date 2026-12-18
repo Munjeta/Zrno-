@@ -1,5 +1,5 @@
 /* =====================================================================
-   CENOVNIK
+   CENOVNIK (cene za Železnik; za Zemun vidi LOKALI ispod)
    Ovde se menjaju cene i stavke menija. Svaka stavka:
      n: naziv,  p: cena u dinarima,  v: količina (nije obavezno),
      d: opis (nije obavezno),
@@ -172,6 +172,24 @@ const MENU = [
   },
 ];
 
+/* ---------- LOKALI ----------
+   Cene iznad su za Železnik. Za Zemun se svaka cena množi sa "faktor"
+   i zaokružuje na 5 din (110 → 145). Promeni faktor ako se promeni razlika. */
+const LOKALI = {
+  zeleznik: { naziv: "Železnik", faktor: 1 },
+  zemun: { naziv: "Zemun", faktor: 1.3 },
+};
+
+// "125 / 155" at a location: every number times the factor, rounded to 5 din.
+function cenaZa(p, lokal) {
+  const f = (LOKALI[lokal] || LOKALI.zeleznik).faktor;
+  if (f === 1) return String(p);
+  return String(p).split("/").map((x) => {
+    const n = Number(x.trim());
+    return Number.isNaN(n) ? x.trim() : String(Math.round((n * f) / 5) * 5);
+  }).join(" / ");
+}
+
 /* ---------- line icons (24×24, drawn with the text colour) ---------- */
 const MENU_ICONS = {
   kafa: '<path d="M4 10h12v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H15.4"/><path d="M3 21h16"/><path d="M8 3c-.8 1 .8 2 0 3M11.5 3c-.8 1 .8 2 0 3"/>',
@@ -195,7 +213,7 @@ const MENU_ICONS = {
 function buildMenuHTML() {
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const icon = (id, cls = "") => `<svg class="micon ${cls}" viewBox="0 0 24 24" aria-hidden="true">${MENU_ICONS[id] || ""}</svg>`;
-  const price = (p) => `<span class="mcard__price">${esc(p)} <small>din</small></span>`;
+  const price = (p) => `<span class="mcard__price"><span data-p="${esc(p)}">${esc(p)}</span> <small>din</small></span>`;
 
   const card = (it, cat) => {
     const media = cat.photos === false ? "" : `<div class="mcard__media${it.img ? "" : " mcard__media--empty"}">${
@@ -215,7 +233,7 @@ function buildMenuHTML() {
 
   const addons = (g) => `<div class="maddons">
       <p class="maddons__title">${icon("dodatak")}${esc(g.title)}</p>
-      <ul class="maddons__list">${g.items.map((it) => `<li>${it.img ? `<img class="maddons__img" src="${esc(it.img)}" alt="" width="48" height="48" loading="lazy" decoding="async">` : icon(it.icon)}<span><b>${esc(it.n)}</b>${esc(it.p)} din</span></li>`).join("")}</ul>
+      <ul class="maddons__list">${g.items.map((it) => `<li>${it.img ? `<img class="maddons__img" src="${esc(it.img)}" alt="" width="48" height="48" loading="lazy" decoding="async">` : icon(it.icon)}<span><b>${esc(it.n)}</b><span data-p="${esc(it.p)}">${esc(it.p)}</span> din</span></li>`).join("")}</ul>
     </div>`;
 
   const tabs = MENU.map((c, i) =>
@@ -333,6 +351,23 @@ function buildMenuHTML() {
       select(tab);
     });
   });
+
+  // Location switch: same drinks, prices for the chosen place (Železnik by default).
+  const locBtns = [...document.querySelectorAll("[data-lokal]")];
+  const locNote = document.getElementById("menuLokal");
+  const setLokal = (lokal) => {
+    locBtns.forEach((b) => {
+      const on = b.dataset.lokal === lokal;
+      b.classList.toggle("is-active", on);
+      b.setAttribute("aria-pressed", String(on));
+    });
+    panelsEl.querySelectorAll("[data-p]").forEach((el) => { el.textContent = cenaZa(el.dataset.p, lokal); });
+    panelsEl.classList.remove("is-repriced");
+    void panelsEl.offsetWidth;
+    panelsEl.classList.add("is-repriced");
+    if (locNote) locNote.textContent = `Cene za lokal ${lokal === "zemun" ? "u Zemunu" : "u Železniku"}.`;
+  };
+  locBtns.forEach((b) => b.addEventListener("click", () => setLokal(b.dataset.lokal)));
 
   // Mark the bar once it sticks, for its shadow.
   if (barEl && "IntersectionObserver" in window) {

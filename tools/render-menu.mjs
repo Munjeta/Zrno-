@@ -13,11 +13,13 @@ const ctx = vm.createContext({});
 vm.runInContext(readFileSync(`${root}menu.js`, "utf8"), ctx, { filename: "menu.js" });
 const { tabs, panels } = vm.runInContext("buildMenuHTML()", ctx);
 const MENU = vm.runInContext("MENU", ctx);
+const LOKALI = vm.runInContext("LOKALI", ctx);
+const cenaZa = vm.runInContext("cenaZa", ctx);
 
-// schema.org Menu: one section per category, sub-sections for its groups.
+// schema.org Menu per location: one section per category, sub-sections for its groups.
 const num = (s) => s.split("/").map((x) => Number(x.trim())).filter((n) => !Number.isNaN(n));
-const item = (it) => {
-  const prices = num(it.p);
+const item = (lokal) => (it) => {
+  const prices = num(cenaZa(it.p, lokal));
   const desc = [it.v ? `${it.v} l` : "", it.d || ""].filter(Boolean).join(", ");
   return {
     "@type": "MenuItem",
@@ -26,20 +28,23 @@ const item = (it) => {
     offers: prices.map((p) => ({ "@type": "Offer", price: String(p), priceCurrency: "RSD" })),
   };
 };
-const section = (c) => {
-  const groups = c.groups.map((g) => ({ "@type": "MenuSection", name: g.title, hasMenuItem: g.items.map(item) }));
+const section = (lokal) => (c) => {
+  const groups = c.groups.map((g) => ({ "@type": "MenuSection", name: g.title, hasMenuItem: g.items.map(item(lokal)) }));
   return groups.length === 1 && groups[0].name === c.label
     ? groups[0]
     : { "@type": "MenuSection", name: c.label, hasMenuSection: groups };
 };
-const ld = {
-  "@context": "https://schema.org",
+const menuLd = (lokal, id) => ({
   "@type": "Menu",
-  "@id": `${SITE}#cenovnik`,
-  name: "Cenovnik Zrno kafe",
+  "@id": `${SITE}#${id}`,
+  name: `Cenovnik Zrno kafe, ${LOKALI[lokal].naziv}`,
   url: `${SITE}#meni`,
   inLanguage: "sr-Latn",
-  hasMenuSection: MENU.map(section),
+  hasMenuSection: MENU.map(section(lokal)),
+});
+const ld = {
+  "@context": "https://schema.org",
+  "@graph": [menuLd("zeleznik", "cenovnik"), menuLd("zemun", "cenovnik-zemun")],
 };
 
 const put = (html, key, content) => {
